@@ -1,9 +1,9 @@
 export const AUTO_NEWS = {
   "metadata": {
-    "generatedAt": "2026-07-01T16:26:42.608Z",
+    "generatedAt": "2026-07-15T15:26:14.985Z",
     "updateEveryDays": 15,
     "source": "google-news-rss-filtered",
-    "updatedTopics": 11,
+    "updatedTopics": 9,
     "note": "Auto-generated. Topics without 3 strong candidates use curated fallback newsData.js."
   },
   "countries": {
@@ -11,48 +11,48 @@ export const AUTO_NEWS = {
       "topics": {
         "origins": [
           {
-            "headline": "Dato clave para Orígenes de las finanzas internacionales: Tencent prueba TenPayGo para simplificar pagos de visitantes en China",
+            "headline": "Dato clave para Orígenes de las finanzas internacionales: México llega a la revisión del T-MEC con el mecanismo de protección de inversión en la mira",
+            "source": "expansion.mx",
+            "date": "10 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONC0tQ2JjaUk5SlVkSVB5UU9aalFYMHhydEFMcV8wcGlhMXRjcmN6OTlFV0pTbXNtVUh4cjc3dUVmQ3VnMF9sa2w4NjlNTDhSdE1UQ3hjb25tWDFFNFFlVmtFcV9NODBDdjV0RUtMelZFcTVJbnFQcWFSRWp5XzJhQUFlVFl4U1BO0gGWAUFVX3lxTE1DU0hpb0RPRjJRNlh5clZDUW9hNXFha2Q5X2V4ekp4dlZOMG9JV215eUtRakZVeTI5S2VPb3JaODh0bVhYWmR6dXFJMWhYYnhCRTMyS2hJWlBmZGNodWdLdUlsSloxQ3ZVSjVLM0tKYkstdWc5X1k3UkloeWR6eFYyRlhIX1JsdkV4dGg2MnZhSlN1bkVMdw?oc=5",
+            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. México llega a la revisión del T-MEC con el mecanismo de protección de inversión en la mira expansion.mx"
+          },
+          {
+            "headline": "Contexto reciente para Orígenes de las finanzas internacionales: Nubank obtiene la aprobación final para operar con licencia bancaria en México",
             "source": "Yahoo Finanzas",
-            "date": "28 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOekNRNlJjQy1SSmVvel9nbUI4dVJmU193YUNHd0ItZ1RibXNPQVFpTVBhVXZPaUc0Unpoanp5aFBNa0FoOGU0dFdKOFFRQThTQkhLMnVXZW9kblFNaUxUYkpEZk9KSlRVNlZKQUtfNFU1cnZkcnVrZmctMW1JbkE1c1ZMZ3R1NEo4ZVFIa0piV0JZczFBT0hwTnZ2WWkwZ1U?oc=5",
-            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. Tencent prueba TenPayGo para simplificar pagos de visitantes en China Yahoo Finanzas"
+            "date": "10 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOXVXbnlFOVhzLS13N2JpNmFhd2ZsazNtRDlXX0JRS2tBc0VUdXdCUEQ4ekQ5VVVRal94c25JaFl6MGdTaVY4bWxHa2VfeUJyN3I4MHN4bjVKN3kzamppbE9idnhiMXNhMjQ5ZkE0dndGck9rNGt3VFRlMlBBWVpQZnROelM4Y2Iyci1BYXAyNFFqcTN0ZW9XOU5rN3lXNnd4V0E?oc=5",
+            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. Nubank obtiene la aprobación final para operar con licencia bancaria en México Yahoo Finanzas"
           },
           {
-            "headline": "Contexto reciente para Orígenes de las finanzas internacionales: DolarApp evoluciona a ARQ con una inversión millonaria para México",
-            "source": "expansion.mx",
-            "date": "6 mar 2026",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wU211eTJ5Q2ZxU0k1dkxpTFVOQTNibDhfX2hFcEtkMjZTN0NTOHVROVVnWnNTNzhqdjVYNjhjODdhVVZla1BSejlpN1NqSGdTT084REp2LXctOVN2elFUVHl6WXU0Qk9zOGEwZUZHaTNsY3lG0gGCAUFVX3lxTE5uQjZYRFNzRXBDb3k4b0MyZWd6RmJsVWFZbzFWREo3OERoNnRSM0pQbWx0OXlPanEwQmFZN2p2T3ZwenZaRThyZXFwemQyZHo1b0JkUzE1Zkx3c3VXMWlOeG1QUW5yY3JObnhNSHlfZ3kydnoteExCVm9YRjlGZ3VOUXc?oc=5",
-            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. DolarApp evoluciona a ARQ con una inversión millonaria para México expansion.mx"
-          },
-          {
-            "headline": "Lectura financiera para Orígenes de las finanzas internacionales: Mercado Libre anuncia inversión histórica para México en 2026 de 4,600 mdd, creará 8,500 empleos",
-            "source": "expansion.mx",
-            "date": "8 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXRKb0NVWUhQNnA0NlZzTlF6bFdCS3VrQkJVb3dkZlkxeWx6UjJyMmxVSTNQUld6Z0hISjlQdWdLVjJHZ2ZtQUNJcUxsNGdEc3JEZFBjeGlkS2czSjRvTHpXbjYzdFRBd2lNZ2tVMjRXdDhpc0FKcExNd0NCcDZjOGtmMS1fVHNtVXh0M3RyOTBYVnVCVGtRVUlB0gGnAUFVX3lxTE5kakhIdjduMnB0QlNlOE82dlJpdC1fZWtENVJiY0FON2I3ZXNqTnBnRTExSDJoTWxhTF9HdkN4Tjh1aThqZG9JWUdMQnZvdWVOaUJJTVMxcUxNU3dXblZ3aGtGUUhZOUtBcFZvN3lXVFdzREMyYWw4LU50QlN0UHk5RXdNY2t1aTdkM1M0UHBOMnFtSkg5dVNhZ0VfWGh2enJxWl9NUmw0?oc=5",
-            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. Mercado Libre anuncia inversión histórica para México en 2026 de 4,600 mdd, creará 8,500 empleos expansion.mx"
+            "headline": "Lectura financiera para Orígenes de las finanzas internacionales: Reap apuesta por blockchain para transformar los pagos transfronterizos e inicia expansión en México",
+            "source": "El Economista",
+            "date": "24 mar 2026",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYWV6TlNvUE1nZUk4ZE9TY2cyeDRYelJQY2xWanJsWnFuaXlaUWJkUWZFc01FOGVjQm5UQ3A2SF9JTDhFRGowaGRHeVFOLUlrdWJ0OC1zZHJyVzRnR09nRFFJM3ViZnYwWkpLQUlOM2VrNEZXd3JLdXB0LVp3VUZWbER4TUY1UlE0Z25fa1ZmdGxTUW5FV3NoSzB6Skh3dzMxYk54LTRTOWh5MHZqWnItb3JUelNCNjhKeTUxQ3Y5bUpYYmhWWjNaQi1yT0dFUl9IUmlQLVdtOXM5QXZzMmVIRHlzakhaeVZnemfSAe8BQVVfeXFMTVltWlZ1OE1ReTFVbU9ZMXVlWFQyaTVjUW1xaTNWZkJVWXlWS0RyUnR5b2JHU0ljMXpmcUdpQ2s4RFJUTGhlV3ppekJHekRnUnhYVDI1MVlfZDMxRVAxc2VVQnZTWHJBU0RMYUtEZTZhcFhhY0NFcUNyRi14YXdsNFdIQ2piRGtaajVnRGJhaEp2OFltaEs1Mnd1cDNNRU5nbC1JYUpRQTBoQ1ZiR2ZoLVR1VGhObmhQdG9tRnNFaE1ya0VQM2YzMzJHd2pnYk1RNnVXWEtxNTl4TVA4QVdpa1B3dVdrTzVUbzdqcU1ZOTA?oc=5",
+            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. Reap apuesta por blockchain para transformar los pagos transfronterizos e inicia expansión en México El Economista"
           }
         ],
         "interdependence": [
           {
-            "headline": "Dato clave para Interdependencia mundial: México tiene con qué responderle a Trump si hace eternos los aranceles",
+            "headline": "Dato clave para Interdependencia mundial: Lo que México puede ceder y lo que no",
+            "source": "El Economista",
+            "date": "6 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16Ni0tS081YVBmNF9MRjg5bGNDdFVZWno2aW5KR2ZTNGFKc2p1Sng4MkNJY3RvU1NIVWtwUm1uMDY4ZnRJUWotRWJlLXlPNzZIUnJ0WDZrRExOVTJGSktIckhVbzFDb0ZoYVRvLXlSRVV2WGNKR1loQks3MnktUdIBgwFBVV95cUxOUDB5djA1Ym53ZHRndE95LXBXQTltamhySmFwSzM4X3BxZ0lGcTVsM1hDX2xNckhteW9ieDZIRGotbmhJMjNONEJjOFoybGZCeTc2bi1EMDdWc3drRG9NbzVBUzUzZ05EWUd6RWhleEppdWcwdGJmMGI1dkVUOTlhamdMdw?oc=5",
+            "summary": "Actualización automática filtrada para interdependencia mundial. Lo que México puede ceder y lo que no El Economista"
+          },
+          {
+            "headline": "Contexto reciente para Interdependencia mundial: México tiene con qué responderle a Trump si hace eternos los aranceles",
             "source": "El Economista",
             "date": "22 abr 2026",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1cwRE4tY0NBeW80OTF5M0lqekZWbXRBMDFtRWxPR1BYN1BPV3dMUFRsbHMtM0VvWHpRaW92c2R2VmtNcmU4UTAzZVdjVTJvUnF4MzFIelRiUXFvdXdFNXV5LTBJN3RGM2xSMDVOX1Z5Tkt2WmNNak1mYnFEb2JISVdOWFljOWZZdElLTUM0UEIzZko2QVRGQ3A3Z00wUU14Sl9IcDhB0gGrAUFVX3lxTE4xZGlpZmtCZ2JGWVRUZ3RUbEhRd1NMS3N5ZzZDYTJDTDVFU1NWdFptRDdETWlsRy1VTmRvWV9MUjBJeEV6M2Z1V3VVRFBqdnU2dHFPZVJ3WVR5UE5Tb1VadDFWR2Iyb0Y4YzhLNE1YeEx1RkJLVDdxdXRpZEZlREtjTnUzUjlPQy02WklzMFJ0TXVvZDlMNWM0TGpOQkRvQUdvYXZPT1JSV29BUQ?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1cwRE4tY0NBeW80OTF5M0lqekZWbXRBMDFtRWxPR1BYN1BPV3dMUFRsbHMtM0VvWHpRaW92c2R2VmtNcmU4UTAzZVdjVTJvUnF4MzFIelRiUXFvdXdFNXV5LTBJN3RGM2xSMDVOX1Z5Tkt2WmNNak1mYnFEb2JISVdOWFljOWZZdElLTUM0UEIzZko2QVRGQ3A3Z00wUU14Sl9IcDhB?oc=5",
             "summary": "Actualización automática filtrada para interdependencia mundial. México tiene con qué responderle a Trump si hace eternos los aranceles El Economista"
           },
           {
-            "headline": "Contexto reciente para Interdependencia mundial: El espejismo automotriz de México",
+            "headline": "Lectura financiera para Interdependencia mundial: El espejismo automotriz de México",
             "source": "expansion.mx",
             "date": "2 jun 2026",
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iWllyMEZZSnlSRkd3RUl5dlh5djd1TGY2RUFBRzI2bGc1Y1QtZ2pzaVpHNzRvQ3BJT0FRTjR5dFI0a2xBS1pvMXZjbnVjR0NNV2RIUkxIMlc4Y1IwcGRkaktkaWpDdW41aGg5MkJZajNVR0FuckEzVGZGb0UzQdIBiwFBVV95cUxQT05ITVpuaW9ZMktZWUZvc1BzRTRlU08zeG5BYmtLaTI1N0VwNTlmeHlCOUxqSEwxaUlFaUVRUWdaUDRFRXdlN2Nod2FWcGNGQ2FPb3FXNzBDdWVSbVREdVVuSWtFXzkxQ1BSVU9fOGcwSWJNUmZJUzhJZnJhRDRXREZoWGpqS3RkZmo0?oc=5",
             "summary": "Actualización automática filtrada para interdependencia mundial. El espejismo automotriz de México expansion.mx"
-          },
-          {
-            "headline": "Lectura financiera para Interdependencia mundial: Quitar las exenciones del T-MEC le saldría caro a EU: empresas y consumidores pagarían 466,000 mdd extras",
-            "source": "expansion.mx",
-            "date": "30 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV2o2UU5pM19MdXFYTlVNQjFRRHNoQlJNejNYM2FyQjE1NEVDSVVCZWhCQjI0cnBiRHN5a1pGeVk1MnBTcmxlU3ZKY3o5MlZPQkYxZXE2SXAyYU5RTUdScTRCemdxWkgteUVwTkcyazNyZF81VVFXdEw4MllLblYycEVpT0dyQdIBkwFBVV95cUxQRURtVWZ4UWpreXhFVC1mWnRPMUFaTlBxakZMTmtVclFkdndJelFlNG0yYjFlZzRjZ21OamdnOEQyN2lRX0lNMTMwb1YwQUZpaml6UEYwVXJJSGxIeGVEWlQxd2E0WFMtdEpxbE9WMzE3aGNMaW9VeFFCMUxEcF9rZ0I5X2RxMjNEbWRSTnpZM2ZPUXM?oc=5",
-            "summary": "Actualización automática filtrada para interdependencia mundial. Quitar las exenciones del T-MEC le saldría caro a EU: empresas y consumidores pagarían 466,000 mdd extras expansion.mx"
           }
         ],
         "monetary-systems": [
@@ -64,64 +64,41 @@ export const AUTO_NEWS = {
             "summary": "Actualización automática filtrada para principales sistemas monetarios mundiales. Precio del Dólar hoy: Peso mexicano sube tras 4 días de caídas; ojos en Banxico Yahoo Finanzas"
           },
           {
-            "headline": "Contexto reciente para Principales sistemas monetarios mundiales: Peso mexicano avanza levemente frente al dólar ante panorama de tasas en México y EU",
-            "source": "El Economista",
-            "date": "26 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHoyN0xzNno0T2ZZYWJYcm5yUFFmbm5WT3ltdFNDcHlxVDR5bGpJVlRObEZUaHpOYUt5VVlQZnNFQVFxU1ltcU5OeFN0NHVOVkd6NkVDaEF4bTUwX0dYdG9rTUt4R1RqbTlCZU10SkN4U1h3cF9mTHBPZ3F6eXp4Q204NXphQUhNT2xRZ2p0aFFiQVJHQUJYQTNLOFYtSE55aGpIWTNUamRBZ9IBrwFBVV95cUxNMnVMNkN1MTJOT0dlanktVVVPc1I4T1JPWDIyN2NzRTdtZGpyY2stZjQ0NHJmakpRWWRwVmRaNGhGVUZybUFOZXpXelVLZUFWQVBkbEZydXZQZEJndGdCUHJ2Nk1sQl9Xc1RMUW14YnhhQkVyeklrbEFZUzM4THhBenB2SHJmV1l5ckoxQUZtVTZRdE9hcUh4QVlQWnJNV281d1JiWFBQOHdDd0RsNzBN?oc=5",
-            "summary": "Actualización automática filtrada para principales sistemas monetarios mundiales. Peso mexicano avanza levemente frente al dólar ante panorama de tasas en México y EU El Economista"
-          },
-          {
-            "headline": "Lectura financiera para Principales sistemas monetarios mundiales: Precio del Dólar hoy: Peso mexicano rebota al cierre tras pausa de Banxico y PCE",
+            "headline": "Contexto reciente para Principales sistemas monetarios mundiales: ¿Cuándo moverá Banxico las tasas nuevamente: 2026 o 2027? El debate se intensifica",
             "source": "Yahoo Finanzas",
-            "date": "25 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlVmc0xEZjJoNVVLMDlPckZBaFBlZjI3TUI3Q0E3dzBQbVF1RGI1STJZR3Jic2lnY3M4aS1zM0V2RkVEOFZ3cXFIRXBkMzN3QnAwMUhnMUFIanRRcUsyMC1qZmFsb3RpVDBDeTN5Ynh2SjFvS0ZUYmFvQXZTT3U4Z1NsVTJobXViRVozd01MRzRqclp2RWVXZmFRTQ?oc=5",
-            "summary": "Actualización automática filtrada para principales sistemas monetarios mundiales. Precio del Dólar hoy: Peso mexicano rebota al cierre tras pausa de Banxico y PCE Yahoo Finanzas"
-          }
-        ],
-        "double-entry": [
-          {
-            "headline": "Dato clave para Contabilidad doble: Posición de Inversión Internacional y Posición de Deuda Externa Bruta en el Primer Trimestre de 20261",
-            "source": "banxico.org.mx",
-            "date": "22 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ3VuTzhmTzBRTWE2RlpBX3JhLXJLYjZ4enFmcnVzZHpMbWpzRDNBS0tmSDF5QkdKWm81RlNuS1Njd2dUaENSUDd2OHRsWE00dkVuS3k3WlRqQ05RVHZIbmQ3c0FwbFFuVks1YVFOdWhSVXhQd3l4amUyRFc3WlFWSi1xQmdfUndOd29sUHp4T05KbktnMTF6LS1Ecmg4YU8ycmpEWEtFVXdMU3MxblZvYkp2ZGRzSkkydkkybHlUaFQyR2tCZXRZYlp5ZVY?oc=5",
-            "summary": "Actualización automática filtrada para contabilidad doble. Posición de Inversión Internacional y Posición de Deuda Externa Bruta en el Primer Trimestre de 20261 banxico.org.mx"
+            "date": "8 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWlZmVWxreFNJMjlkUkRXajBNbGNZcmYyVFVTNUpzVFVqcGpJS0E5SVI1NV8wM3hoSEE0Q3FKMVBNbm1JN2lOdVdkRU4wTXFfc3BIUTM0V3Q3QXZXaElYa0tETGQ4NG1Kc3JKWHM2SVQzcFZwXzRSUXRUVG9IcWlSMC1Vd1Frdzl5VTlUbTVfQ0x1bGNsTGdkdFlSdTZaVDg1aklBanE1QW8?oc=5",
+            "summary": "Actualización automática filtrada para principales sistemas monetarios mundiales. ¿Cuándo moverá Banxico las tasas nuevamente: 2026 o 2027? El debate se intensifica Yahoo Finanzas"
           },
           {
-            "headline": "Contexto reciente para Contabilidad doble: Cuenta corriente, con déficit de 15,878 millones de dólares en el I Trim. del 2026",
-            "source": "El Economista",
-            "date": "25 may 2026",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVjhRaTZ4b05mRXgzejlZT1dtYWJKSHpPYmpVQy1LelVkNmdxNDhyMVZXQ29VSjdoY0ZwTk54U0RBdXQ1dUlmMDlXdHd5TXZ4T2M4ZjN2VUxIQ0M1cjF1clM5azJxWl9GM0FTYlpMaUpTeGZHMmdEdUdBVHFudEM0bWxDamhwQ3BiU0N4VExJTHNUT2hZS1RjQVVQMGEycjRYRWk0cDNuNVR0bDE5WWJBNGtCV1BsT1lxV2xpQ0tlaFZFdXNwWmstWWNEcjk4d2vSAdQBQVVfeXFMT1dwbVVibTQwbG5XdlBWa1JIaXk0VHpKTGFleE1icEtXZnJ5bDlneXNFMVdUclEyaTNyUzJqdmVNV08wdmdUVHQwSXNScUhucXZCdUFlaE8xeUlPaEh5TEhFQjdFRzI2VmN3TEhueExJRHVEWlB6RWQzOV9Zc2x4VXoyXzZEMlFsUm1jRW9ja0JpVGxsNUNueW5nc0ZHSnFsTWMzcXl4ejBSc21PZFdrYXZxclVWRzZPeGpsczdtUm9QcUtwT0djYUlJTElzMldzaGoyaWs?oc=5",
-            "summary": "Actualización automática filtrada para contabilidad doble. Cuenta corriente, con déficit de 15,878 millones de dólares en el I Trim. del 2026 El Economista"
-          },
-          {
-            "headline": "Lectura financiera para Contabilidad doble: Posición de Inversión Internacional y Posición de Deuda Externa Bruta en 20251",
-            "source": "banxico.org.mx",
-            "date": "23 mar 2026",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNjBIUkxZV2tJdExuWi1CME5lNVpaaWxkNkpMOXFJZW52aWhlZkh0RHM4YTl0QzVia3lmY2lnOTVZeHpSd1BVUlZEaWYtQWhQZld6cnc3OXhFR0Q4SkdtYWRCUWJoMHlQcjNvbmpZOUxqaHdteUlWRGg3ZTZJWjhfOGRBUjg1RVhyR0d3NmlONVVQbl8zRDdqTVNxaDU0VXNwS0tRQTliMWh3d3lSRndWaURzUmtybkNDYzlQNmVRckxVVFRydzVwMFhkajI?oc=5",
-            "summary": "Actualización automática filtrada para contabilidad doble. Posición de Inversión Internacional y Posición de Deuda Externa Bruta en 20251 banxico.org.mx"
+            "headline": "Lectura financiera para Principales sistemas monetarios mundiales: Minutas Banxico: ¿Qué se necesita para que vuelva a bajar las tasas de interés?",
+            "source": "Yahoo Finanzas",
+            "date": "9 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjRpbXVCNXVRZDFKZDlveGFJaXJyaHRRYmZzM2VGMVFzeElwX2oySC00WVp0R0lJcW9sbHd5YXlfNVZ3aW5fWG5ieFU3dEd6TW9la3RBZmdoOEhBc0drVE9iMWlLMEJZMElfUTF0US1BR283ZlBVSG1lNTB0SDBjN09aeUVNenAwU0V0TFpBTnk5YXR1YnNWaDV3?oc=5",
+            "summary": "Actualización automática filtrada para principales sistemas monetarios mundiales. Minutas Banxico: ¿Qué se necesita para que vuelva a bajar las tasas de interés? Yahoo Finanzas"
           }
         ],
         "fx-theory": [
           {
-            "headline": "Dato clave para Teoría del tipo de cambio: Precio del Dólar hoy: Peso mexicano sube tras 4 días de caídas; ojos en Banxico",
+            "headline": "Dato clave para Teoría del tipo de cambio: Precio del Dólar hoy: Peso mexicano gana con menos apuestas de alza a tasas de Fed",
             "source": "Yahoo Finanzas",
-            "date": "25 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSmRiVTlOZ0tzSVI4RHZaX1hmRWlLV3BSV0NyU3dIMDRMZXNNTGFGRE9iMkU0S0lOMzhPdHlQUDJjLXVwRFpPNEZfUXowcmlYOGZNbW5VSGg5QjczRS1JSTdDRG9zQU5FYjI3NEhYVXNMeHozZEphZ2dNU1BVUGNDM3haU3lmYmJtWVJrR1pWZ0U3WVVqR3hNOQ?oc=5",
-            "summary": "Actualización automática filtrada para teoría del tipo de cambio. Precio del Dólar hoy: Peso mexicano sube tras 4 días de caídas; ojos en Banxico Yahoo Finanzas"
+            "date": "15 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVYxMlFKZVhMMnA4WmRCUmpaemVLNVlRVUlRdzFLTU01Z05BNlJ6NlNBdzI3cXpzYlRaY1lFM1ZzNUs5WHA3ZE1KbVkwN25xX01ibmc3TVNlZUhqcFd1bGVrTVQ0ZjJxd0pzUndNNDJhWDVZRFZDRWlmSUp5Wk9wSlhrRk9TNjZqcXNERk1sNzJnV0FFTklXZQ?oc=5",
+            "summary": "Actualización automática filtrada para teoría del tipo de cambio. Precio del Dólar hoy: Peso mexicano gana con menos apuestas de alza a tasas de Fed Yahoo Finanzas"
           },
           {
-            "headline": "Contexto reciente para Teoría del tipo de cambio: Precio del Dólar hoy: Peso mexicano rebota al cierre tras pausa de Banxico y PCE",
+            "headline": "Contexto reciente para Teoría del tipo de cambio: ¿Cuándo moverá Banxico las tasas nuevamente: 2026 o 2027? El debate se intensifica",
             "source": "Yahoo Finanzas",
-            "date": "25 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlVmc0xEZjJoNVVLMDlPckZBaFBlZjI3TUI3Q0E3dzBQbVF1RGI1STJZR3Jic2lnY3M4aS1zM0V2RkVEOFZ3cXFIRXBkMzN3QnAwMUhnMUFIanRRcUsyMC1qZmFsb3RpVDBDeTN5Ynh2SjFvS0ZUYmFvQXZTT3U4Z1NsVTJobXViRVozd01MRzRqclp2RWVXZmFRTQ?oc=5",
-            "summary": "Actualización automática filtrada para teoría del tipo de cambio. Precio del Dólar hoy: Peso mexicano rebota al cierre tras pausa de Banxico y PCE Yahoo Finanzas"
+            "date": "8 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWlZmVWxreFNJMjlkUkRXajBNbGNZcmYyVFVTNUpzVFVqcGpJS0E5SVI1NV8wM3hoSEE0Q3FKMVBNbm1JN2lOdVdkRU4wTXFfc3BIUTM0V3Q3QXZXaElYa0tETGQ4NG1Kc3JKWHM2SVQzcFZwXzRSUXRUVG9IcWlSMC1Vd1Frdzl5VTlUbTVfQ0x1bGNsTGdkdFlSdTZaVDg1aklBanE1QW8?oc=5",
+            "summary": "Actualización automática filtrada para teoría del tipo de cambio. ¿Cuándo moverá Banxico las tasas nuevamente: 2026 o 2027? El debate se intensifica Yahoo Finanzas"
           },
           {
-            "headline": "Lectura financiera para Teoría del tipo de cambio: Peso mexicano avanza levemente frente al dólar ante panorama de tasas en México y EU",
-            "source": "El Economista",
-            "date": "26 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHoyN0xzNno0T2ZZYWJYcm5yUFFmbm5WT3ltdFNDcHlxVDR5bGpJVlRObEZUaHpOYUt5VVlQZnNFQVFxU1ltcU5OeFN0NHVOVkd6NkVDaEF4bTUwX0dYdG9rTUt4R1RqbTlCZU10SkN4U1h3cF9mTHBPZ3F6eXp4Q204NXphQUhNT2xRZ2p0aFFiQVJHQUJYQTNLOFYtSE55aGpIWTNUamRBZ9IBrwFBVV95cUxNMnVMNkN1MTJOT0dlanktVVVPc1I4T1JPWDIyN2NzRTdtZGpyY2stZjQ0NHJmakpRWWRwVmRaNGhGVUZybUFOZXpXelVLZUFWQVBkbEZydXZQZEJndGdCUHJ2Nk1sQl9Xc1RMUW14YnhhQkVyeklrbEFZUzM4THhBenB2SHJmV1l5ckoxQUZtVTZRdE9hcUh4QVlQWnJNV281d1JiWFBQOHdDd0RsNzBN?oc=5",
-            "summary": "Actualización automática filtrada para teoría del tipo de cambio. Peso mexicano avanza levemente frente al dólar ante panorama de tasas en México y EU El Economista"
+            "headline": "Lectura financiera para Teoría del tipo de cambio: Minutas Banxico: ¿Qué se necesita para que vuelva a bajar las tasas de interés?",
+            "source": "Yahoo Finanzas",
+            "date": "9 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjRpbXVCNXVRZDFKZDlveGFJaXJyaHRRYmZzM2VGMVFzeElwX2oySC00WVp0R0lJcW9sbHd5YXlfNVZ3aW5fWG5ieFU3dEd6TW9la3RBZmdoOEhBc0drVE9iMWlLMEJZMElfUTF0US1BR283ZlBVSG1lNTB0SDBjN09aeUVNenAwU0V0TFpBTnk5YXR1YnNWaDV3?oc=5",
+            "summary": "Actualización automática filtrada para teoría del tipo de cambio. Minutas Banxico: ¿Qué se necesita para que vuelva a bajar las tasas de interés? Yahoo Finanzas"
           }
         ],
         "fx-market": [
@@ -133,64 +110,41 @@ export const AUTO_NEWS = {
             "summary": "Actualización automática filtrada para definición y funciones del mercado de divisas. Precio del Dólar hoy: Volatilidad del peso mexicano desatada el jueves 28 de mayo Yahoo Finanzas"
           },
           {
-            "headline": "Contexto reciente para Definición y funciones del mercado de divisas: Precio del Dólar hoy: Peso mexicano sube tras 4 días de caídas; ojos en Banxico",
+            "headline": "Contexto reciente para Definición y funciones del mercado de divisas: Precio del Dólar hoy: peso mexicano baja de 17.50 por dólar; sufre pérdida semanal",
             "source": "Yahoo Finanzas",
-            "date": "25 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSmRiVTlOZ0tzSVI4RHZaX1hmRWlLV3BSV0NyU3dIMDRMZXNNTGFGRE9iMkU0S0lOMzhPdHlQUDJjLXVwRFpPNEZfUXowcmlYOGZNbW5VSGg5QjczRS1JSTdDRG9zQU5FYjI3NEhYVXNMeHozZEphZ2dNU1BVUGNDM3haU3lmYmJtWVJrR1pWZ0U3WVVqR3hNOQ?oc=5",
-            "summary": "Actualización automática filtrada para definición y funciones del mercado de divisas. Precio del Dólar hoy: Peso mexicano sube tras 4 días de caídas; ojos en Banxico Yahoo Finanzas"
+            "date": "10 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONDlaa0FJMEJkQnNhYnpGTGhSOWJ2dGZpTHZjU1FCRmRna2d1Mm9nUW9sUno3dEVuSTZtN0xBamJSbHRIOUhaaGt5NENRdTZyNnpabWVVZWFPd3pVRjI1RWRfRkg2R0Y5b0R0bl9kbjlhSGItQ001NTctX2N0QkZlRTNMbXFCYTJBeDlnOTg0amFrN2lHc1k3Yg?oc=5",
+            "summary": "Actualización automática filtrada para definición y funciones del mercado de divisas. Precio del Dólar hoy: peso mexicano baja de 17.50 por dólar; sufre pérdida semanal Yahoo Finanzas"
           },
           {
-            "headline": "Lectura financiera para Definición y funciones del mercado de divisas: Precio del Dólar hoy: Peso mexicano rebota al cierre tras pausa de Banxico y PCE",
+            "headline": "Lectura financiera para Definición y funciones del mercado de divisas: Precio del Dólar hoy: Peso mexicano hila dos días de caídas; presionan EEUU - Irán",
             "source": "Yahoo Finanzas",
-            "date": "25 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlVmc0xEZjJoNVVLMDlPckZBaFBlZjI3TUI3Q0E3dzBQbVF1RGI1STJZR3Jic2lnY3M4aS1zM0V2RkVEOFZ3cXFIRXBkMzN3QnAwMUhnMUFIanRRcUsyMC1qZmFsb3RpVDBDeTN5Ynh2SjFvS0ZUYmFvQXZTT3U4Z1NsVTJobXViRVozd01MRzRqclp2RWVXZmFRTQ?oc=5",
-            "summary": "Actualización automática filtrada para definición y funciones del mercado de divisas. Precio del Dólar hoy: Peso mexicano rebota al cierre tras pausa de Banxico y PCE Yahoo Finanzas"
-          }
-        ],
-        "effective-rate": [
-          {
-            "headline": "Dato clave para Tipo de cambio efectivo: Peso se depreció 0.91% frente al dólar durante junio",
-            "source": "El Economista",
-            "date": "1 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFhDWk9tNi00SWhIdlQ3dERkbEp3MUI3b1hFbmRfeWdZS0hzM0VlTjU5OERVNUlYTjF1MEE2U2x4QnhmQlRsTGdDODUxVE1LVlVHRnludno0SmNXbzVMN01tSE1LSnZXVm9GN09iMGJqOTFoZ0JBN1hiNnpTTVduMDQydXJMVFpNNU83M2xpVVJIcWdyNFVXMGxiSXl0VzdU0gGmAUFVX3lxTE9tQzdKTm4zd3VXc0NzeF81cVRRal9NVFM4Z3RpOUNJTHZoVGUwS3pBQWg1M0RNb1E2NDBOR2RGR1JmSFkycXdMSTBEQWo3d0lUYnF5aXpYcnVWRkpFbFJUcWxjNHZCaG1EOVI3UTBEb3hseWRjanI0NjJSOEo0dXdoZzVGbDg2ZEpuclFwUmtXSEdhRkFjbUJ1QnY4SlF0Yldqc3l0ZkE?oc=5",
-            "summary": "Actualización automática filtrada para tipo de cambio efectivo. Peso se depreció 0.91% frente al dólar durante junio El Economista"
-          },
-          {
-            "headline": "Contexto reciente para Tipo de cambio efectivo: Peso mexicano cae con fuerza frente al dólar ante avance del petróleo",
-            "source": "El Economista",
-            "date": "20 mar 2026",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQelo1UTgwTnIzZ1E2N0pZeGhuWFBGem5qcEF4N0NkemJpOFVvS1JfSm9TZFRtbnZGTXZtVjdyeVlGRGpERm4xbjVnYUY5N0o1cFVna0VUMWRTdEM4MDVmempBenNaaVNpNWhTZXJTbnFwN0dicFBONElGVUJhMHBUTkZZNERHdFB6RGVrdUw0U0ZTSTdwR1dvZHRKSmt2NFFqSUczYXZfWmrSAa4BQVVfeXFMTlp1XzRNbTQxbmV5OUdGa3I1aTNUNm4yZS1YSHpXcHpPMTZRMGRXTVNQcUVaRG5WRFVVQVRqcUJFSnhvOW00cTc3MGltSVZIV3dUbEZPOFpYVFZoTmY1bUx4a3U2VUVTNnVTSjRfUl9zNlhBeXdRVTFrSXVVeXAyV0FSVmcwSklMNVhqc2czVjYyVlNBbW5yYlhoaGh4eVdEVW43ZGdKbi0ycGJONXhn?oc=5",
-            "summary": "Actualización automática filtrada para tipo de cambio efectivo. Peso mexicano cae con fuerza frente al dólar ante avance del petróleo El Economista"
-          },
-          {
-            "headline": "Lectura financiera para Tipo de cambio efectivo: Peso mexicano avanza frente al dólar por optimismo sobre posible acuerdo entre EU e Irán",
-            "source": "El Economista",
-            "date": "12 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmFhV0c5Z2FtSzBJSnlzd2tyOFZndkxUYWpOTlp5Y1JzbXdLRzFjTUZxdEgyWUFhTkNyS1dQZXUtZEJyYVVIZWg2NjRyQ3hNdjh4cmZyejRUcjBuZWMzcGJwcDN2TTNvUTJOQk4zUFVTT1JyWHhFVFNDNXpKYXpXOWxOUFcxTWkyRjVzQTQ4OThWTFpZTU1IVkNFVkZBZ1VvZXhGVGRfZFjSAa4BQVVfeXFMTmE4eFFvcHZ0RlpRNnNLdEJRR2otNnl1eE0xLUJpSG83b3VZcUFjdU55Y2dETWp3ZF81dUpQS3JPNngwVDd0UnpOY29LRUs0dWlnb0F3QmI0VTB3WEhLbW9lZy1LRUgwbzJ1V3c3VnpnLTlKdUlxcHRCQXVJUWRIS2VwM0lpRkYxTFpRRlMwSThsVzVMeVZEeXVwaUF5WGdxZy1ENTBNRTNiTV9vV29n?oc=5",
-            "summary": "Actualización automática filtrada para tipo de cambio efectivo. Peso mexicano avanza frente al dólar por optimismo sobre posible acuerdo entre EU e Irán El Economista"
+            "date": "8 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGwzY0ZCWXNQUjFrc3VWX2RHZnprelBvUzRGVmNsSmpkRWpsMHN4Uk1jczVndEhjMjU5TGNQRUNVeHpqUXRGeGRIZUVmUEdjejFHeEE4bFRIaDlqMWdHUi1qMHJSUHRUYkFqYTR5ZEJZWkUxajh3OGE3a3l0ZG1ZR1g2Ym9hQU81ZzBCVVNiUWFxeFZ2a1N6aQ?oc=5",
+            "summary": "Actualización automática filtrada para definición y funciones del mercado de divisas. Precio del Dólar hoy: Peso mexicano hila dos días de caídas; presionan EEUU - Irán Yahoo Finanzas"
           }
         ],
         "international-cases": [
           {
-            "headline": "Dato clave para Casos internacionales: México, el más vulnerable ante revisión prolongada del T-MEC: Oxford Economics",
-            "source": "El Economista",
-            "date": "1 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1RHUEFBUi1nTkc1Mm5RbEw4c3dodDluYXlrZGhlRDJzUDZRWmtyUi1jTk1ZM0Z3dWpDMG10TlJNUU5vaGIxVEtLTHNkSkNTZ1JKYVoyMDdxVEkyUHd5eTJ4aGtrS3ZUTFRQcUlDTUY3TkhvMWNYZFRuRU5BcUZOUGlPMEhsUXZPNlRSWTNDOXBPaVhUczlsZ1cxczliSThCRy13Q1NfN3JZU1Ryd2l3eUw0V1BNN3VSVDVtZWg1TdIBxAFBVV95cUxOa1dsUEFRMzdNdnRVaUNpTm4yRWtFQ3F0aXdNQ3cyT3NsQmlqWUpzTElzbDZ1dnRFa2Y3THVnYV9wN3REZUZTOUlfN3pNcG5nYm1SWWtTam1VSlhfc0NfSUdSdk1oU0g0X2l4NzJ3X1hJdG5SRHRQY2tSdE93QmYxckdkMlZZZXNOWXRTUmtCTmRraldJT3dPSENCZGpEenhfaTNpdVppZ3JNeFU1SXhTcDJta1FIekJzc1RLU25MY2NqaG9q?oc=5",
-            "summary": "Actualización automática filtrada para casos internacionales. México, el más vulnerable ante revisión prolongada del T-MEC: Oxford Economics El Economista"
-          },
-          {
-            "headline": "Contexto reciente para Casos internacionales: México, frente a deterioro en inversión y finanzas públicas",
-            "source": "El Economista",
-            "date": "13 abr 2026",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdjdJX3IzTFdCSzdyR2p2V21ZYzdPV0ZqbnZpOHEtWHV4UEV3c0VfbFF2NnZWNUx3WHV6NFBUcU14X1FZaVp5U0xRTzFXNF8zQzRZXzRadHE5T2JrT2YwMTRBRWhTcTRSa0VsclhqUnBZQnRnbEF1SVY5Q0pLeGhYcmIwWnozenBkT1YycU5zTkhJMlhGaUI1R0xaMm1YZDd0RnFTaVJXSXQ5cEJzVlNSU0d4SdIBuAFBVV95cUxPaDhvRTRzT20tOWVXMFBXekhZb2ZHMHFpcUwzckcyTkNkQUpVOUNIdnNPR19WMEdReGZiaWNPSjlvbTNJTEJsbWY4UjRvaThOd2VGZHM5X2UzLUZSLXdXdmEzUGFZLUN1NldSRzlHZjBzcFR6OWtwMHRwLUZlQ0prdjBybVlVR3E0YWdDYTVfN011N1hwWTJtSUYtMnhkT0RraFBuZU5Fc012ZG03RlNqWm00WkJKNmpO?oc=5",
-            "summary": "Actualización automática filtrada para casos internacionales. México, frente a deterioro en inversión y finanzas públicas El Economista"
-          },
-          {
-            "headline": "Lectura financiera para Casos internacionales: México atrae inversión récord; el siguiente reto es retenerla",
+            "headline": "Dato clave para Casos internacionales: México llega a la revisión del T-MEC con el mecanismo de protección de inversión en la mira",
             "source": "expansion.mx",
-            "date": "11 may 2026",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOTNnRjAybndQMVg1MTFHeGRYSjk3ak91ak9yTHFHVnNVbUNya1JpMkU2Z0xrSEI3RkNzUEJBZGN0d2pBZG02Z3JhRnkzOHRJLXJRNzJ5NkQ5ckhmRm5IMlJnejRTUk1EWjF0OUhOYmlHell0emdUQzRBekhUX2F6V0hsYzM3aDBHdE5uaVVvc3RiVU5tMGU4Rm0zUlN6bE5FUXfSAa8BQVVfeXFMTjV3NUVGMGo4cWs1YklzLWZqNXVUMUc4QWxHbU1ZdDVnQjlvWm45WkhwM09mSHl0LXpneWFtU1JIUzVGUl92R0g3LWU5YUExamZnQmpzaTFCQ3JHb084M2QwYTFjSUo4M2V0UUR0QTdMVGxIVmZmX0pzTDlzN0lfaURzbGhOVlZBOWh4c2RLbkx6YjY3dFZYdFdSejFjVkJmZHEteGtMTXdYOWNPYW0tVQ?oc=5",
-            "summary": "Actualización automática filtrada para casos internacionales. México atrae inversión récord; el siguiente reto es retenerla expansion.mx"
+            "date": "10 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONC0tQ2JjaUk5SlVkSVB5UU9aalFYMHhydEFMcV8wcGlhMXRjcmN6OTlFV0pTbXNtVUh4cjc3dUVmQ3VnMF9sa2w4NjlNTDhSdE1UQ3hjb25tWDFFNFFlVmtFcV9NODBDdjV0RUtMelZFcTVJbnFQcWFSRWp5XzJhQUFlVFl4U1BO0gGWAUFVX3lxTE1DU0hpb0RPRjJRNlh5clZDUW9hNXFha2Q5X2V4ekp4dlZOMG9JV215eUtRakZVeTI5S2VPb3JaODh0bVhYWmR6dXFJMWhYYnhCRTMyS2hJWlBmZGNodWdLdUlsSloxQ3ZVSjVLM0tKYkstdWc5X1k3UkloeWR6eFYyRlhIX1JsdkV4dGg2MnZhSlN1bkVMdw?oc=5",
+            "summary": "Actualización automática filtrada para casos internacionales. México llega a la revisión del T-MEC con el mecanismo de protección de inversión en la mira expansion.mx"
+          },
+          {
+            "headline": "Contexto reciente para Casos internacionales: EU señala obstáculos en energía, inversión y comercio digital en México",
+            "source": "expansion.mx",
+            "date": "1 abr 2026",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR080cHpmZmRYa2MweHQxajRVanhhVlpfU2ZTUXMyNVBDaU5SUHFnb2I5V0NMUU9jRlE3VVRqZmVwWElPcDc5d1pmM0V3ZzZLcFdBNXcxQU1QVjhocjBEVVBGNEFGY0gxN0R2anZ4MnhiQnpOS3Z4UUpaVjNMUzBVMFBCUmE4Vm5DTzVlVjdzRWQ0dER5dm5V0gGkAUFVX3lxTE1KTDE5Q3pjd01hV2dKbHEyRWNtV3I1WS04WlJ2d2tyVGRCQTVaLUNtQUZjV0c0Z2ZpX0htYWFNdnBuQ0VCRzloeS10cGx6cTFjaDRqZkZSN1NpY3VSWFU4UlpwaXVYamRJdEtOaDhUejJ5RFprSk02Q2JaVFQzcHY0dTFqQ1ZBWnFVeVVSR0hmZjdMdkI5Yk1CQkMyQkVlVXQxUGtH?oc=5",
+            "summary": "Actualización automática filtrada para casos internacionales. EU señala obstáculos en energía, inversión y comercio digital en México expansion.mx"
+          },
+          {
+            "headline": "Lectura financiera para Casos internacionales: La inversión manufacturera de Occidente y Asia converge en México",
+            "source": "expansion.mx",
+            "date": "13 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMDdiVHhfSzdPeDVMejJaSFFpMkwyZllLbnY0dGVTZmhZZFBmRl9uQTVtNFlxRGFhbFB2aGNWWVZzUVY1OG1CdnNFeXBJVUV2SERvQl9RWW91QVNoMG1VVlR4MVJzN2FoX2hnYjRfbTFDU0RySm9qWFBjUG0yQy1wY0dDRWg2c2NF0gGWAUFVX3lxTE91dWQwMGtUeDBxZS02cmswcURSdjBNUlR1ZUhNN1JuNjI2bmluS3lZcFBPZm5aSXYtUUJ5QW9EWGZBVHNRYUF1TXl0eC14dnVRbk9mMnlmbVRNYjFKRjVORXUzUjdNUFVKT21ZRUVILS1WUFJJRDFCSks3QUxrbFBHRjcwMUtORXJxM2JSVXp6VXFKNmpEdw?oc=5",
+            "summary": "Actualización automática filtrada para casos internacionales. La inversión manufacturera de Occidente y Asia converge en México expansion.mx"
           }
         ],
         "china-rise": [
@@ -202,41 +156,41 @@ export const AUTO_NEWS = {
             "summary": "Actualización automática filtrada para surgimiento económico de china. La inversión en infraestructura es la clave del crecimiento de China El Economista"
           },
           {
-            "headline": "Contexto reciente para Surgimiento económico de China: Las exportaciones de China se dispararon en abril a un ritmo mayor del esperado",
+            "headline": "Contexto reciente para Surgimiento económico de China: Las exportaciones de China en junio suben un 27% interanual por la fuerte demanda de IA",
+            "source": "Yahoo Finanzas",
+            "date": "14 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNmd5NzNYNlZtRzVQT0VJcDlxS2dYb0h6dkoyaFFCMHFGZUlJdHl6VVA0cUR3eWlfVFR4QWcyc21fM2N0aVNhYW1aNUU3SkZDOG91Y21VQ1ZKT1Q0dFBWbEoxMmxIZVkzYkstSjB6a2d5ajRYSW9vUmh0SVp0alpacUtub3ZpYjNySjRkUDBqYjRqcU45cFE?oc=5",
+            "summary": "Actualización automática filtrada para surgimiento económico de china. Las exportaciones de China en junio suben un 27% interanual por la fuerte demanda de IA Yahoo Finanzas"
+          },
+          {
+            "headline": "Lectura financiera para Surgimiento económico de China: Las exportaciones de China se dispararon en abril a un ritmo mayor del esperado",
             "source": "El Economista",
             "date": "9 may 2026",
             "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQXVXZWNjc0tMODlzWmVBSWhMVGhxWTctUWJsVFBzYXNfTi1ZQTBqS3lmTFV1ZXUwcEZGZ0tITXU1aElTczF4eFJwc3ZVTWV4dk5KUlZhRUxGM2pzM1NXZmNrMm1nbjdBVGlTaEZDZHZSVVdXUjR2Y2V5aUVRazlRQnljZkFnQzY3SVVfbmRHT2RrTUJpc1BkMDBMMm9Ga1A5WkRHRGhETHpSVkxGMDhNQThZanQtRUc2M2tF0gHAAUFVX3lxTE9fM0FZNFlmWi1oUkpvREswclI1dDQyZXF6bzlsQzNQbzRabTdxeVdVd0gxYm1FWXN0Q3JtZWhXWl9GSDBidkxRLVJCNllZY1Zkc1VkZFhfTmttemNheXN6UHcwQ2hKSUY5cmlPQzR3dWF1eERiTnhNWEFlWm1Ud3pqM0xsWjdwWHI0Sy1jVVc3ZDJZUjIwMVR0d09COUwwaV9NWC0wdFhVWlB5X0Y5NGtaeVZJTEliTUl6ajJxdVp6cA?oc=5",
             "summary": "Actualización automática filtrada para surgimiento económico de china. Las exportaciones de China se dispararon en abril a un ritmo mayor del esperado El Economista"
-          },
-          {
-            "headline": "Lectura financiera para Surgimiento económico de China: México acelera sus exportaciones; rozan los 70,000 mdd en mayo",
-            "source": "expansion.mx",
-            "date": "26 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzd2Mnh4eGY0T2lKbERQOUIwalFheUprUjdRRDFVMXFMc3FJQ0k2U3I1UWJRdDQxSjdObUU4Z0RzckxZMFdHM0s0d3dnVDUzLU0tLUFJVjRDNzBZT0hpWnJXYzNiRG1pT3V4QmZWRWdsRVljV1E2aG1COTQ5OUJ4bFRpY9IBkAFBVV95cUxNNFRrNG1NMU1Gb2FxMGs3VDJiM0RqLUliVFAwZmlVN09XUFlrUVRxVU4tTWhoekZ5Znp1dllDd3RUMWVUNFZDUk9iYW9aUjJjMXcwa1FadUdUU2tIb1E2R3BJTlp4cm5vVGFCNmxBZmdSdVBScUI2RThPdldmZGhZNDRaSFNvMk43anpXT1VvTnA?oc=5",
-            "summary": "Actualización automática filtrada para surgimiento económico de china. México acelera sus exportaciones; rozan los 70,000 mdd en mayo expansion.mx"
           }
         ],
         "power-shift": [
           {
-            "headline": "Dato clave para Cambio en el poder económico mundial: Geografía de México a favor, leyes mexicanas en contra",
-            "source": "El Economista",
-            "date": "13 abr 2026",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNXzlqZ0tSY2NPXzQ5am9NVFlEZFFsMHBkbkVoQmZtWUVIUkk2bHFrek5XNVZRb0YwMUdsdjZzMmhnMzhnZ01QLTBoSjE3UzgwZVI4YmJpN3JfYnVadGJDQVFqd213MGN4S284Y0pIQVV0RTlBY1hEUVlJUDJiUUNkTVFLWDJMd0kwa0ZaQ3lKdXRUY2tCSm92NEllUEViRzlj0gGmAUFVX3lxTE04LWxFTmVyUnV5WlZuVTNvRDM4T2pvdXI3aEUwak9uMW5LeXJxR2NYckdheUNQenFYNWVRdlNMSTMyNkR1SVBsbzhKYVBSZk9Sd3JQcXB2Q2ZTaExCNFAxTFBTZHpMb2JiQmI1WEY1bS1GRjN3TTBNRmRSUExwYl9ZQURGR2ZCZU1YaHluSG5zcnZMMXk4cWRrWmhvWFlST1pER1VETVE?oc=5",
-            "summary": "Actualización automática filtrada para cambio en el poder económico mundial. Geografía de México a favor, leyes mexicanas en contra El Economista"
+            "headline": "Dato clave para Cambio en el poder económico mundial: Del chip al data center: México exporta el boom de la IA, pero el mayor valor de la cadena sigue fuera",
+            "source": "expansion.mx",
+            "date": "3 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWlXU1BXWmhFQjVrSXVFd2NWRWtVTVVXWV9vbXdjY0FuRDJuTS1zbVZqQVFvUExrQzByTl9TTHJWR2tsNlA5SXNMSFhPc1ZjN0Zwc1liLVI2NDRsMFJfM1d3bkQzQ3FZRGdGbkpCQnQ0ekRRN0lEMFFhaFF6OXdoeG1aNDloVUpCczI5cE9PVXJfS1BIamJreXZ3ZEp2YmvSAawBQVVfeXFMTm01eUhNN2V3YjU1NEtRTnhUSThfcmg0NmNJOTlEeFgtMUdwX3NDT184blgwb3o3OXFDSVk1bC0zM1dzems0YUo5Tnc0cTROSWY5aHpnRVFRMlU5TS1kYXl5V3dCT3lHVFVfM2lOTkJVang0eFpDd3UtMEJIaV9OSndtNzZteF9ibmN1dFJSaWFjTmxSbWlrUWpFdjhNSzN2cFRoVm9FMGVydGZSWQ?oc=5",
+            "summary": "Actualización automática filtrada para cambio en el poder económico mundial. Del chip al data center: México exporta el boom de la IA, pero el mayor valor de la cadena sigue fuera expansion.mx"
           },
           {
-            "headline": "Contexto reciente para Cambio en el poder económico mundial: Visas H-1B: Oportunidad tecnológica de México",
-            "source": "El Economista",
-            "date": "29 may 2026",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTlaR3draERFRUZ1MFp5VXNXSmttNnVIekVKbFpNUWxPMGdFb0YwNHJyWE1wMzRWM1oyZXhNUXppWUxVbDZiWFBqTWJtb0J5NHRoeHNWWDhyQnI5VE5BNWpabEN6TnBIWEpITl91TGNlSHBKWjRJdXR0VXBDQ0xhT3U0NWJOc0lleHBBTzBvenlZQlpQRzkzZVZJWE02X29scGRrbdIBqgFBVV95cUxQU3ZHZlRrb1k4U2J1QTdXVVBkZEFUT3B3OGV6OG52aXhEYkltdU1lMjVfdDJRRE5nVE5taUV3ZndGaGppMFV3MVZwVGl5TTc1LTh1c1FjMmMyZ0Vpd2ZZdkpCMWQ4UmRralVqdlV3dFBndk9MUTlXa1R1X09CLTZuNGtjQlFRWjJSVlB4WUtSSHo1UHJRaHV1WmZYZ05lMnZkOUV2SDVPRDk4QQ?oc=5",
-            "summary": "Actualización automática filtrada para cambio en el poder económico mundial. Visas H-1B: Oportunidad tecnológica de México El Economista"
+            "headline": "Contexto reciente para Cambio en el poder económico mundial: La inversión en autopartes pierde su brillo en México y hay un claro responsable de su caída",
+            "source": "expansion.mx",
+            "date": "12 may 2026",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHpjdmRCdmJPVllnMC1nOWZJdnBTdTJ2S1A3SV9STXdvVEo0SXBDb0pIdE55YVhhYWtrSXdHMExEdE9YZ2tfd1BmRU1IcU56MlR0cGl3MWN2Qm4zYXZFWjMwMW1mLVlkeGJWWVdlQnBsUXNkVDZvQXFaSWpZVGtyUTBjcFlyanRsVkJpNEdWV0s5NVdEaHQ0eURDTdIBqAFBVV95cUxOc0dTZ0E2V1JwakVJeVhUZVdoYVMzQ0ZJS1hOZmp3N0lyOHZ3b3JvbV9rSkxHYXZXSmhjbzFqVk9BZWpxemhrbVJSUWhoZ0kwWFpCODdUaUpMeFlnclpxZ0FHYlU3Uy12QXI0OVd3SDBLdmVlazd3TEtZNjFCVUNMbjVqMjEyY2FSMnR5TjJVajk1dklpRWVraVdob3E2MTlPclZFclcwcDU?oc=5",
+            "summary": "Actualización automática filtrada para cambio en el poder económico mundial. La inversión en autopartes pierde su brillo en México y hay un claro responsable de su caída expansion.mx"
           },
           {
-            "headline": "Lectura financiera para Cambio en el poder económico mundial: Tramitología cuesta hasta 3 millones de pesos por empresa en Jalisco: México Evalúa",
-            "source": "El Economista",
-            "date": "17 mar 2026",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTlhuSGJRN2RLY0dVWG5veWR5Qmo4MWhuRHlaQXNRSmRPX21oTkpSREhNZ2VpU0FBNHBTUDd6U1VkSEx2cVJDY215Mmt4NXBmdkZYZVdQd1JKVzhsVmlaZlpoZTdYWnFDa0VjSV9uZzhLYzNxS2JudW5qNEVLYlNDYlNYbXhtMWVfOFprenRNZlpvVHE5LXV6VzZ5eHRNUVE2Z3pKQ0tIaTY2S3p0UmQzcWtGQ19CZ3lZZ0oxT3ZtSVhKV0E4d1HSAcsBQVVfeXFMT2VLblVyejhKTWVrQldnZkRBR3c2RHNRSjZydHRpUHdsbFJUcXM0VDhkMUJfWElMTklOdGZENE5ScVBFUUlGLWFMUnpYRzI4RFBTcEY4MjVLeHl2a3RiMC1xWXFYdHRydnRHNThDZjdaMUlOelhMV25LWGJpNXRSNEhWQWc2WWRUcUo4bTQyYTBwcGxITDRrbm9qMjRwUnJwZEExbFJaU1QwTXFtYnJaSWNiVmNXNEx2LVhaUFFwTTZVVmt6aTZRWG5neHM?oc=5",
-            "summary": "Actualización automática filtrada para cambio en el poder económico mundial. Tramitología cuesta hasta 3 millones de pesos por empresa en Jalisco: México Evalúa El Economista"
+            "headline": "Lectura financiera para Cambio en el poder económico mundial: ¿Quién es el dueño de Flex y por qué invertirá 1,000 mdd en México para data centers?",
+            "source": "expansion.mx",
+            "date": "17 abr 2026",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkVCa1RxcUVvX2xYM2dYSzFfM3JLQTZUZURFNzBlZnRKM0NYU05kYU1oV2h6akt0MHhwaUFPZ3ZoODg4TkpBQmZXUmIxSllzTF83aUF6ejJabzZNbkNGQ0pXdkRlYXFPT0U1VjZ4T05NV0Z1U0ZBWl93Q0tDdWt0bVgwU2FqemhZNE42UzMtZTRGUnh5OXF3dVkyYUd0LWVPcHfSAa8BQVVfeXFMT0I3VUVrbDNvRllnd290NGxOdXFpaHQzdGpEcWNhSFhGd0hHdy00aFAxODMtOEh0VTNIQ3VFTlNCdkNtMHZWR2xZYWdkMWhLN1BlZXBrOVFTaFkybFFkNEk5TFhyT1RoTDd5bFI4a1dDUVZRWFFNVkhTVkhVREw5ZFh6N2dtSko4SmJhV21JVElCeWRTelVfTmJoYVQ2S3Y2amJSN2R6OVpCNUdvUEVuVQ?oc=5",
+            "summary": "Actualización automática filtrada para cambio en el poder económico mundial. ¿Quién es el dueño de Flex y por qué invertirá 1,000 mdd en México para data centers? expansion.mx"
           }
         ],
         "crisis-2008": [
@@ -248,17 +202,17 @@ export const AUTO_NEWS = {
             "summary": "Actualización automática filtrada para crisis financiera de 2008. La menor deuda externa es una ventaja para México frente a las calificadoras de crédito expansion.mx"
           },
           {
-            "headline": "Contexto reciente para Crisis financiera de 2008: El gestor que ganó 900% en la crisis de 2008 lanza una gran apuesta bajista",
-            "source": "Yahoo Finanzas",
-            "date": "25 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbVRySUpHcVMtb1NZamdZLWhROHFvdUFwYWhhcFVVT2ZQeXhiSkRmNmdYMG9oWEJpUXQwUjMzVDlqVldwWkNIckVDMEs3RmEzM2hCNEljYkE4Q0pta1Y4SS1hRGdfQ2JCQ1ROV2lWV1JlTU9oZC1lcUNCVkpSUVQ3a2pzM3FFMDkzZEFWQkM3WW9GQnhTTFd6Y3FpYUd2SkU5OWVJN1ZXa1d1dk9vSlBKZDlEVFl6VTNUMFhoQU9veEpRRmhNOFl2dENodw?oc=5",
-            "summary": "Actualización automática filtrada para crisis financiera de 2008. El gestor que ganó 900% en la crisis de 2008 lanza una gran apuesta bajista Yahoo Finanzas"
+            "headline": "Contexto reciente para Crisis financiera de 2008: El organismo europeo de estabilidad financiera analiza los riesgos del crédito privado",
+            "source": "El Economista",
+            "date": "10 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONmJvYkJTaDBpUGpsQjR6VmxYWDk2a2lkYmFKYmcyT1ZWcHFzb2dnWnV1LTJEaHhzbU1uMFlQdEpIUWczMnZQTW1tUm53TWVZLXc5TkR4T1FkTUt0QWk4eWZadmtZaVVfcElVblNtYmp1SGl5YTRCLTV6aXRkMFJwZXhvcll1d2U2T3NlWjRGRVBscjhiZTZuLWpSbXF4ZVhvYkNUcUZYWlNUYUNxN3d0Q1NqLXJhakpxWmRwUDExZzItdHNJc0lRX1lPS1hlQml6QkhmY2hvU0Y2Z9IB3wFBVV95cUxQVjFjUnRHamYtNzZCT3h4MXRPYlZWcXZkZlhVb1ZjMW9TQXNSNlo5RjI4WlZPZWxMSVZZU19HRUpONnJYWVk1c3VtdVFtYXp5RkxJRkNFQzVsSkNMWXZ1TDIxeHdyUjhWeWV1TDQzQzV2dTM0VC1FeDNMMzFMUjlPbkt1S0owSi1lR1ZSdDJ4M0xDMjE5S2ZBdTk5Y0VrVXM0emdGcUdhZER1LUlMU3JsR3JSbjJZX2pYcUpDR1lCOVhFUXJpbTlVNlN2TU5EY0dNX3N2aDJDQ0RYYmNXbHo0?oc=5",
+            "summary": "Actualización automática filtrada para crisis financiera de 2008. El organismo europeo de estabilidad financiera analiza los riesgos del crédito privado El Economista"
           },
           {
             "headline": "Lectura financiera para Crisis financiera de 2008: ¿Está llegando a su fin el auge del crédito privado?",
             "source": "El Economista",
-            "date": "3 may 2026",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN1o5a2U1YWxfZkdfbUFwUXA4OFd3UjJ3eERocXlobHJ2bWRTTGJSZFl0OWhKY1pWX3p5NEtLaXprdTlFUnB0N29OQkpteEtKNEFWbUduTi1JcGNzU3dhRGJuOGpyajNHeGFsSlh6ZThfXzlCYk9WWkRzYXg1a0pWQVctaUZpa1dHa3h3bTkzbEo5a3dz0gGaAUFVX3lxTFBNeXVDOEFNdEJYWlFQb1NTUjU2cW5nRF9ONHJOVXlWY2dEdVZnLUtMbjlCQkNoUS12Z2ptY2loQ3Y1aG9VUjIwUGRuWHdZN3hWYUFMS2tpZDh2OUdVcDV5TlI0VFZ5Z0EydnE1MUhob0haeDk2QmRIeFlPNkNnd29jTHRUZ0dxRjNnZlR2ckI4Tm4ybTl2X1hqTHc?oc=5",
+            "date": "31 mar 2026",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOay0yTmphT3VWcnB6SUpYQnFrd2d6ZDhFNTRNV3MzNVFiOURfWk1vXzJYaTFGYS05V0FoTHF0RUdGcGZOTHl5NXFaSDQtT1lsRWdjeHA4QXVOdlhFbTJJd1BrbVJKYl9QeGdMT3ZOUEx0bUloOHJlX2tUZXRGejUtYXpUN0hXUE93MmJBLTV3S2lmakUx0gGaAUFVX3lxTE9IcE1RUThYNVdUaW40UjIyNnhxWmFWZ05qaERUVk1jLVdnTzd3a092Q0U4T3pBV1JNbExENWJheXlBZkhEOE9ucl9WU0xQQ1RRLUpEOUJIOUpCeTlLdXVLWjhrLXJvb3pPQnhabmhRdXJWN3NmLVVPUk40Ukw3cXZMX0dmSWZCRWFkWVg0eWJ3WGtHemU4Q1dOdFE?oc=5",
             "summary": "Actualización automática filtrada para crisis financiera de 2008. ¿Está llegando a su fin el auge del crédito privado? El Economista"
           }
         ]
