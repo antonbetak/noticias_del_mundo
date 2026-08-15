@@ -1,9 +1,9 @@
 export const AUTO_NEWS = {
   "metadata": {
-    "generatedAt": "2026-08-01T15:00:19.021Z",
+    "generatedAt": "2026-08-15T14:21:39.393Z",
     "updateEveryDays": 15,
     "source": "google-news-rss-filtered",
-    "updatedTopics": 7,
+    "updatedTopics": 8,
     "note": "Auto-generated. Topics without 3 strong candidates use curated fallback newsData.js."
   },
   "countries": {
@@ -11,25 +11,25 @@ export const AUTO_NEWS = {
       "topics": {
         "origins": [
           {
-            "headline": "Dato clave para Orígenes de las finanzas internacionales: Fitch sigue viendo a México como un emisor con Grado de Inversión",
+            "headline": "Dato clave para Orígenes de las finanzas internacionales: México y Corea del Sur descartan un TLC; negociarán un \"marco formal\" para comercio e inversión",
             "source": "El Economista",
-            "date": "29 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN096aUVpMEI1SUtyQWRfbkVyUzZLbFFJVkd2TDEwLXhrXzlMYzlWc3cxdFhEV0UxVzBhb0dLOWpNTENPMF9xRmxRUUh1WHRxRXN0cFp1ZkROUjlGUWZUNE9CcXhiV1pmanpNeEctZVRyRGZNU3hFeVBQSjNuSFFEcTZ0WTI2TFlGUTJzTXcySDBfTldRSWtkQVZ0ejNkQmxuTndkRGF3RkxmYkNqQ2Vz0gG0AUFVX3lxTE83VmJLTGptMlltQkhkaGRkZnFEdUhNMVFmTG1kQXJVUHZUM2NYcGNyNndBVllHemZpa3NvcUlsVkUxaWUzS1duS3VTaHR3WWNENmkxWGpxcHF0RENxck9Qb3d0V3VzZS0wSF85RlJwV2d1WHluRUJlZXhfQjRUQWQ0Vm5LNjFyaE9KdnJKa1pkU3pEVTFqR0ZqZEZFcUZXUjBobXozMk9OeEk5RUVtMTc2Mm9ieQ?oc=5",
-            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. Fitch sigue viendo a México como un emisor con Grado de Inversión El Economista"
+            "date": "12 may 2026",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWDhzZkdJTDhibjJ0eHQ1TDFyVVQtZlRhaVUwQUJ4LUY1X3VWelpldVNKaFVNX3AzLVRHTDlsRjF6TVZGcWJvV29vRllVaWh2RUVQaWZtTXJMQU8yckJoWU16WDJ1cTI3QXI3T0xCZlFJWU5KeERLRXFLc1FCcUFfVUR4S09LUUotZHVLV1RRdFVneUhNeGl1NWp2X0J0UXFJVFlfWlRvTXN5eTNfOHpGSURSbmRJRER5VW1YYmpOdE5rdjgxU3NrRFIyZm5RUHRGMHpF0gHYAUFVX3lxTE9FeXl1aXVGWWdOUWlGT0lRbUUxakRSWmpMYTcxOUg2ZVU1MDh4dDRlX0REV2xRRUNiVDNWY2lPX1pUTDhrRVRsS2NiaEhKbUxRUmdYVzI3SzI2dzlzakRlZ2poemItMTBTSUFnVkVsaFotZGVjRDNWdmxPV0hMWUl3ODdLV1JnVUVXWU96NDVJWF9pUWFaS2poUG0xVDV5UGZJS25GRURaUVlwUmhwakFrTkNfeDFHVzFnWjZyX3laNlNvUGZzV29UcFA4OTRWd1k2QlNkcS1vbA?oc=5",
+            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. México y Corea del Sur descartan un TLC; negociarán un \"marco formal\" para comercio e inversión El Economista"
           },
           {
-            "headline": "Contexto reciente para Orígenes de las finanzas internacionales: México atrae inversión récord; el siguiente reto es retenerla",
+            "headline": "Contexto reciente para Orígenes de las finanzas internacionales: México lidera el comercio con EU, pero Taiwán y Vietnam pisan el acelerador",
             "source": "expansion.mx",
-            "date": "11 may 2026",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOTNnRjAybndQMVg1MTFHeGRYSjk3ak91ak9yTHFHVnNVbUNya1JpMkU2Z0xrSEI3RkNzUEJBZGN0d2pBZG02Z3JhRnkzOHRJLXJRNzJ5NkQ5ckhmRm5IMlJnejRTUk1EWjF0OUhOYmlHell0emdUQzRBekhUX2F6V0hsYzM3aDBHdE5uaVVvc3RiVU5tMGU4Rm0zUlN6bE5FUXfSAa8BQVVfeXFMTjV3NUVGMGo4cWs1YklzLWZqNXVUMUc4QWxHbU1ZdDVnQjlvWm45WkhwM09mSHl0LXpneWFtU1JIUzVGUl92R0g3LWU5YUExamZnQmpzaTFCQ3JHb084M2QwYTFjSUo4M2V0UUR0QTdMVGxIVmZmX0pzTDlzN0lfaURzbGhOVlZBOWh4c2RLbkx6YjY3dFZYdFdSejFjVkJmZHEteGtMTXdYOWNPYW0tVQ?oc=5",
-            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. México atrae inversión récord; el siguiente reto es retenerla expansion.mx"
+            "date": "13 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORFd2cWY0SnRTMnBBNm9ad0V0cDNHX3ZSU0N3bEdLQ2Rjb21sdzUyRlhDZEJYa0N6cGhkWWNXQzVEQTZkcGpxUWlxd013aWpWSnlLTlc1UGYzYk9PLXhCclhkbUpvWnBRT1pjOEEzVHFBR0tsTnB2cF9PdVdmR1htSl9DZzdfeXRqUjNQUXkzTjF2NnlTLXVWLXJHeWRwbkHSAZ8BQVVfeXFMTkRXdnFmNEp0UzJwQTZvWndFdHAzR192UlNDd2xHS0NkY29tbHc1MkZYQ2RCWGtDenBoZFljV0M1REE2ZHBqcVFpcXdNd2lqVkp5S05XNVBmM2JPTy14QnJYZG1Kb1pwUU9aYzhBM1RxQUdLbE5wdnBfT3VXZkdYbUpfQ2c3X3l0alIzUFF5M04xdjZ5Uy11Vi1yR3lkcG5B?oc=5",
+            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. México lidera el comercio con EU, pero Taiwán y Vietnam pisan el acelerador expansion.mx"
           },
           {
-            "headline": "Lectura financiera para Orígenes de las finanzas internacionales: El PIB de México aceleró 1.5% en el segundo trimestre impulsado por factores temporales",
-            "source": "El Economista",
-            "date": "30 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOclRpZEFXV0N1OHlVNUJmM2hRSVBhOWo3UmdOQjJzVGhrQkM4a3FiT2VlTGtSN1ptRDRDMXhZbHhGOHhmSW02R2QzX2t3U2FMVGgwU0dJNUk0WHdaYWxJbmVJWEMwUlB6XzQ4NEZNTTc1c3A2Z1RtX0NlQW9YdHVPdnpsMXFnVU8xQVhCOTNDUE1fWmZHSEdOdnFONUhYX0FFT1M5ZHVZc09Dck9RaXIyVzFnVU9QZURYdXJET090N1hlaHY5VTQ2M2FlVlPSAdIBQVVfeXFMTjJZVnBjTGVGZEF2WW9jM1hWOS1EUFZsOUVVRUNORkNxZldES0pXSEpONzNDLUNuaTdobUZKVE9Ob2FMVzNBM19MV0tqTlh2aEJjWF9QRnZkWWhqTXFKNl9pbHVvSmZHMVpQRVI0ckRJTEpqeTF2c3drRWw2d0F2cEtyRWttVW84ZDBMZXJaWjhKMXlwUWxYbWUwNGRyTFlZbmRINW9zYzFWNHhUdU8wN2dzTmxvS0lrbFE5MHhUampHNWVZNlE3Q0E4ZjhWMjVmOUd3?oc=5",
-            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. El PIB de México aceleró 1.5% en el segundo trimestre impulsado por factores temporales El Economista"
+            "headline": "Lectura financiera para Orígenes de las finanzas internacionales: México obtiene fallo favorable ante el CIADI",
+            "source": "Yahoo Finanzas",
+            "date": "5 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaDcwLVZtdlJrV2dxU1gtOHZNTDBrV3B0T1JJc3hZa1FZcXZpWk9PaWxtei0yWC1wZFNpek9WNUM1bW1nbjVtTHJOVXl0LS0tWU5FUktRMjNFckZLYTA4SVZfNG1TRG1aeHpWem96V3A4SDkxSmlPZUMwVzROTWRObzZRR2ZtNm5CZFEtQ1B3TmNxWWh0TXhlTFk5SGpsNk0?oc=5",
+            "summary": "Actualización automática filtrada para orígenes de las finanzas internacionales. México obtiene fallo favorable ante el CIADI Yahoo Finanzas"
           }
         ],
         "interdependence": [
@@ -57,94 +57,117 @@ export const AUTO_NEWS = {
         ],
         "monetary-systems": [
           {
-            "headline": "Dato clave para Principales sistemas monetarios mundiales: Precio del Dólar hoy: Peso mexicano sube tras 4 días de caídas; ojos en Banxico",
+            "headline": "Dato clave para Principales sistemas monetarios mundiales: Peso mexicano se aprecia frente al dólar tras anuncio de política monetaria del Banxico",
+            "source": "El Economista",
+            "date": "6 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmQ4b3p1bVJfem5TYWVFOHJIZFNDdGpaS3NoVkp2a1NvZFp3Q19fS1ZNYXpnMTd4djB1UU9SZkdZVDVKeDJDazBxczk3d1dHbjFoN3pYQUVsVkJFWkhrVkp4UGpZSkxtQW1oXzZzYkFuenp3R05ESnVza2JwZnB4ckxpOVc2ak1RWFM3ZGZaM0hYVi1CU3pxZV9xc0lzNHE0THJiV2cteUjSAa4BQVVfeXFMT1I5OFNaYk1MYkt6OFkyUTdMNFpXTHNkdm5Dc0FHbjRNT2dzaEJNckhYS2hLN3hBSDM2eEZQVFRMRnhIOEJmaF9NZF9pUTc0d3U3bW9BLTlqUEgwT0JlZzdkVU1TYzFqM2xGTU1ScHVaRk5TT0lvNms3bHFTU29GdFg1Ti1VbVZEQUdtZ1paUkFXaXBvYjZnTUdFZFluS2dXYVV5dk4tZThoakVmaEx3?oc=5",
+            "summary": "Actualización automática filtrada para principales sistemas monetarios mundiales. Peso mexicano se aprecia frente al dólar tras anuncio de política monetaria del Banxico El Economista"
+          },
+          {
+            "headline": "Contexto reciente para Principales sistemas monetarios mundiales: Peso, cada vez más fuerte; cerca de los $17 por dólar",
+            "source": "El Economista",
+            "date": "14 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGJFUG43MFFrMHloRFViaWRpdUhDVnMtUU1MeDBQTlRGR3FEUkxlY3JWTXptb0h0OTU1SVdxRnY3UWpPWV9feUlPTTdyYURrQlJ5Rjkzc0Y4M1hzb0s0NklhZWFMdUZxVHZMWFdhU2d0d1NzT0YxTm9yT1JlajVnRUwwelFGUHZrOXhNWE9iOHQxZ1BoOGpyRnhBX1rSAZwBQVVfeXFMT1BiRVBuNzBRazB5aERVYmlkaXVIQ1ZzLVFNTHgwUE5URkdxRFJMZWNyVk16bW9IdDk1NUlXcUZ2N1FqT1lfX3lJT003cmFEa0JSeUY5M3NGODNYc29LNDZJYWVhTHVGcVR2TFhXYVNndHdTc09GMU5vck9SZWo1Z0VMMHpRRlB2azl4TVhPYjh0MWdQaDhqckZ4QV9a?oc=5",
+            "summary": "Actualización automática filtrada para principales sistemas monetarios mundiales. Peso, cada vez más fuerte; cerca de los $17 por dólar El Economista"
+          },
+          {
+            "headline": "Lectura financiera para Principales sistemas monetarios mundiales: Precio del Dólar hoy toca nivel más bajo desde junio 2024; ¿va peso mexicano a 16?",
             "source": "Yahoo Finanzas",
-            "date": "25 jun 2026",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSmRiVTlOZ0tzSVI4RHZaX1hmRWlLV3BSV0NyU3dIMDRMZXNNTGFGRE9iMkU0S0lOMzhPdHlQUDJjLXVwRFpPNEZfUXowcmlYOGZNbW5VSGg5QjczRS1JSTdDRG9zQU5FYjI3NEhYVXNMeHozZEphZ2dNU1BVUGNDM3haU3lmYmJtWVJrR1pWZ0U3WVVqR3hNOQ?oc=5",
-            "summary": "Actualización automática filtrada para principales sistemas monetarios mundiales. Precio del Dólar hoy: Peso mexicano sube tras 4 días de caídas; ojos en Banxico Yahoo Finanzas"
-          },
-          {
-            "headline": "Contexto reciente para Principales sistemas monetarios mundiales: Peso mexicano avanza frente al dólar y cierra julio con una ganancia de 1.02%",
-            "source": "El Economista",
-            "date": "31 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjVtQ3NEdTB2S0Z6ZjlOMVFUaURBcl9GbUgtWk56TFV3cElNcE9rdk1ka3NpWnZrN1Z1bHVOQ1A4a3RuN1hXTU15LWVHaUtzeUdkRlc4TE0yaVhndXB6cmFuRnNpWVFxdDdOcHBndG1FMFVncmhiMHNzUmo3bEZhOFYtMUVQN212R3VDenpUbHR1a3k5bGxZM09nWXJQZldYSkc3M3BoNkI3emFyWEHSAa4BQVVfeXFMT1I1bUNzRHUwdktGemY5TjFRVGlEQXJfRm1ILVpOekxVd3BJTXBPa3ZNZGtzaVp2azdWdWx1TkNQOGt0bjdYV01NeS1lR2lLc3lHZEZXOExNMmlYZ3VwenJhbkZzaVlRcXQ3TnBwZ3RtRTBVZ3JoYjBzc1JqN2xGYThWLTFFUDdtdkd1Q3p6VGx0dWt5OWxsWTNPZ1lyUGZXWEpHNzNwaDZCN3phclhB?oc=5",
-            "summary": "Actualización automática filtrada para principales sistemas monetarios mundiales. Peso mexicano avanza frente al dólar y cierra julio con una ganancia de 1.02% El Economista"
-          },
-          {
-            "headline": "Lectura financiera para Principales sistemas monetarios mundiales: Peso mexicano se deprecia por recuperación del dólar, pero perfila ganancia mensual",
-            "source": "El Economista",
-            "date": "31 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWppZnFYdjFqNkl3dndaaWdsZHBEanhDSUw5a2JyU2FoSUJGY3NKLTAwWTd3SHlpNDhHb0NvdVZVQ2cxWVE5WkN4RzZXX0cyd1pZVlI1Q2NSWUhZeGJDZmwtUFhVd3phZ00wVFJuaXdvQmE1aXJSblIwTlhfRHE4UFlrd2VfV0lvb1p2OVhIZjRwU2swOExjSHlnTEl2MEktdjN3d1lhSlg1QdIBrwFBVV95cUxQdWFaLWwzZ3FYQm16YzNWNmhHb3FiTHBMbVlfSURVNWMxNTYtVTJBeDRWSjQ0N3E1UDFUOXlfSEp6SXFaTmpPaDZBYzFQT1lBdU9xejVXZ1h5U2t1Nnc1ZjdlWGRnNGdNQTN6ZWt6ZTljdXFnRlNIVGhlenpVRzRqQTcwNmtUYUpiRHFtZlFDNktfVkwtbmZpM2VXRmJOQ20zSWxHOFBFYml4Tzd4d2tJ?oc=5",
-            "summary": "Actualización automática filtrada para principales sistemas monetarios mundiales. Peso mexicano se deprecia por recuperación del dólar, pero perfila ganancia mensual El Economista"
+            "date": "12 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORk5NUUlnX1NRaTlNbHdDQlp4eTEzSjZoeExIdm5GSDVmOVQ0WFpfY3B1MmRZc255by1UZ1cyX2I4S3dpRkFISjdNT0ZCNU1BeTZaMWZQVTNiWnk1M3p2M0l0Rk8zbmV5OUdJLTg2Z0o4bXdkUnY1Y1hyaVpmYWJVbGY2bS0tMWd3S0xfSFp0UzZCQWNFaHc?oc=5",
+            "summary": "Actualización automática filtrada para principales sistemas monetarios mundiales. Precio del Dólar hoy toca nivel más bajo desde junio 2024; ¿va peso mexicano a 16? Yahoo Finanzas"
           }
         ],
         "fx-theory": [
           {
-            "headline": "Dato clave para Teoría del tipo de cambio: Peso mexicano se deprecia por recuperación del dólar, pero perfila ganancia mensual",
-            "source": "El Economista",
-            "date": "31 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWppZnFYdjFqNkl3dndaaWdsZHBEanhDSUw5a2JyU2FoSUJGY3NKLTAwWTd3SHlpNDhHb0NvdVZVQ2cxWVE5WkN4RzZXX0cyd1pZVlI1Q2NSWUhZeGJDZmwtUFhVd3phZ00wVFJuaXdvQmE1aXJSblIwTlhfRHE4UFlrd2VfV0lvb1p2OVhIZjRwU2swOExjSHlnTEl2MEktdjN3d1lhSlg1QdIBrwFBVV95cUxQdWFaLWwzZ3FYQm16YzNWNmhHb3FiTHBMbVlfSURVNWMxNTYtVTJBeDRWSjQ0N3E1UDFUOXlfSEp6SXFaTmpPaDZBYzFQT1lBdU9xejVXZ1h5U2t1Nnc1ZjdlWGRnNGdNQTN6ZWt6ZTljdXFnRlNIVGhlenpVRzRqQTcwNmtUYUpiRHFtZlFDNktfVkwtbmZpM2VXRmJOQ20zSWxHOFBFYml4Tzd4d2tJ?oc=5",
-            "summary": "Actualización automática filtrada para teoría del tipo de cambio. Peso mexicano se deprecia por recuperación del dólar, pero perfila ganancia mensual El Economista"
+            "headline": "Dato clave para Teoría del tipo de cambio: USD/MXN: ¿Seguirá bajando el tipo de cambio? Proyección UBS, dólar a peso mexicano",
+            "source": "Yahoo Finanzas",
+            "date": "12 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeTE5aHdUbnZxcFRjdGctckVra25Xa1JiQnFNU0NnUlVkT1ZUd3doUTdtMHJVR25EVWhQSVh5X3lMMDNRRVdLc3doT3o3VTZaSURzR3BuZ1ROanNmRkJkSC1JM3hFT0hqdTd2VWpzbUxyVDBMSlhIcDBHR0I3djNGS0h2dERla1NZeFg0bnVfNkk5M0pS?oc=5",
+            "summary": "Actualización automática filtrada para teoría del tipo de cambio. USD/MXN: ¿Seguirá bajando el tipo de cambio? Proyección UBS, dólar a peso mexicano Yahoo Finanzas"
           },
           {
-            "headline": "Contexto reciente para Teoría del tipo de cambio: Peso mexicano avanza frente al dólar y cierra julio con una ganancia de 1.02%",
+            "headline": "Contexto reciente para Teoría del tipo de cambio: Peso, cada vez más fuerte; cerca de los $17 por dólar",
             "source": "El Economista",
-            "date": "31 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmhGNXJ1X25SRWpNNWJEM3RtZFJWUHlqTE1NQ1g0cGpnOHhwZXpQcjZTTng5bnJmWk1NTnJuX2VRRHlaUFp1NHI5UVhEd0J4VkZnZmI0TC1nanZ1cldrcmswdjJMVTk5VWVVOFc3djZkeEdIUTV0XzMzS0VCem55TjBIVDZ0VzBEeUpKQk1RTjhrejdEVG91clV4TENzbDNMeHg1dF8yYWPSAa4BQVVfeXFMT1I1bUNzRHUwdktGemY5TjFRVGlEQXJfRm1ILVpOekxVd3BJTXBPa3ZNZGtzaVp2azdWdWx1TkNQOGt0bjdYV01NeS1lR2lLc3lHZEZXOExNMmlYZ3VwenJhbkZzaVlRcXQ3TnBwZ3RtRTBVZ3JoYjBzc1JqN2xGYThWLTFFUDdtdkd1Q3p6VGx0dWt5OWxsWTNPZ1lyUGZXWEpHNzNwaDZCN3phclhB?oc=5",
-            "summary": "Actualización automática filtrada para teoría del tipo de cambio. Peso mexicano avanza frente al dólar y cierra julio con una ganancia de 1.02% El Economista"
+            "date": "14 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGJFUG43MFFrMHloRFViaWRpdUhDVnMtUU1MeDBQTlRGR3FEUkxlY3JWTXptb0h0OTU1SVdxRnY3UWpPWV9feUlPTTdyYURrQlJ5Rjkzc0Y4M1hzb0s0NklhZWFMdUZxVHZMWFdhU2d0d1NzT0YxTm9yT1JlajVnRUwwelFGUHZrOXhNWE9iOHQxZ1BoOGpyRnhBX1rSAZwBQVVfeXFMT1BiRVBuNzBRazB5aERVYmlkaXVIQ1ZzLVFNTHgwUE5URkdxRFJMZWNyVk16bW9IdDk1NUlXcUZ2N1FqT1lfX3lJT003cmFEa0JSeUY5M3NGODNYc29LNDZJYWVhTHVGcVR2TFhXYVNndHdTc09GMU5vck9SZWo1Z0VMMHpRRlB2azl4TVhPYjh0MWdQaDhqckZ4QV9a?oc=5",
+            "summary": "Actualización automática filtrada para teoría del tipo de cambio. Peso, cada vez más fuerte; cerca de los $17 por dólar El Economista"
           },
           {
-            "headline": "Lectura financiera para Teoría del tipo de cambio: Peso mexicano cierra estable frente al dólar; mercado se prepara para anuncio de la Fed",
+            "headline": "Lectura financiera para Teoría del tipo de cambio: Peso mexicano se aprecia frente al dólar por menores apuestas de alza a tasa de la Fed",
             "source": "El Economista",
-            "date": "28 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNekx4enhqcHhoVW96MVAwY3dEa0dvNDZBSXcxLWtna1VQWXlveV9uUkNpY2dnSkg0ZmM5V0pwV0JSZTNOcjJDV0l3eUNoOG5kWHBRSGpvWmtGTHZIUVBqZ1FWM1ZWaG1hUVFQUl9rZDZhYVNaMDJ2OU9OSzRJQTl6SzhxTlN5RlhwY0JDRWVKM2hSR0pUc05NcmQ0dmxjUVZWS0JoR3VIa3LSAa4BQVVfeXFMUDNtYkgtYzVGa1JvTzdpWVRWV1B5dGp0VUFHeEZlQVFzS0dqM2dsTV84S3NFc3BaSTY3N0k4T2Mwdkt6d3FUM3hidEVJY3N2Mm9rLVNGTnhEYnFTYmNkVGpqWk1yM1VHQWZ5WUNQQUk5V2xOcUdJTHpOLWlMM25qVDFLNWYxOXZVZkphejUwTng0WnJmMzF6eGVyazRIWkIyUEllYkVpZnB3Z2VSLWRn?oc=5",
-            "summary": "Actualización automática filtrada para teoría del tipo de cambio. Peso mexicano cierra estable frente al dólar; mercado se prepara para anuncio de la Fed El Economista"
+            "date": "13 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVEhtVk1QYTRxLXAtQy1LXzBVUWJiTXlxRlVmV0VFYjZFbVJSOWVCWGpDbnBIR3VwVUhDS01JVlN0a01NQXNfNEYyTXBhV1UxcEFOOU05Z1IwcnZ6czF0dmlpSmtXQWNNVk1mUjJ3NDEzaGt4bXpNNVRXaDJVWWpndVRyS2dvWWNrM2l3RVI5WGU4NUhvdHhLZDRQdEN4cm9TVEx1SnJSbEs5T0XSAbABQVVfeXFMT3haemFhVnc0VHJHZngwbng0Y3N3d3ZuTVRpMllQR3M0dFJNYVAyYS1CMG8xakhXY1NlZ2VhcDExalJNRnFpdkNGRlg0aTluNXBSOG1DaFYwU21OUjB6aEFJYkdMLUNMRm1ncnZVOFl3M1ktYjkzQ1Y3NFVWTEd6N0ZESnl6Y3RUb183Z0VXTGRlNWZOd3Y0NG5QUDdaQ1dxUnpWMnFhejlTQllQUVl5c3Y?oc=5",
+            "summary": "Actualización automática filtrada para teoría del tipo de cambio. Peso mexicano se aprecia frente al dólar por menores apuestas de alza a tasa de la Fed El Economista"
           }
         ],
         "fx-market": [
           {
-            "headline": "Dato clave para Definición y funciones del mercado de divisas: Peso mexicano se deprecia frente al dólar; mercado se alista para el anuncio de la Fed",
+            "headline": "Dato clave para Definición y funciones del mercado de divisas: USD/MXN: ¿Seguirá bajando el tipo de cambio? Proyección UBS, dólar a peso mexicano",
+            "source": "Yahoo Finanzas",
+            "date": "12 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeTE5aHdUbnZxcFRjdGctckVra25Xa1JiQnFNU0NnUlVkT1ZUd3doUTdtMHJVR25EVWhQSVh5X3lMMDNRRVdLc3doT3o3VTZaSURzR3BuZ1ROanNmRkJkSC1JM3hFT0hqdTd2VWpzbUxyVDBMSlhIcDBHR0I3djNGS0h2dERla1NZeFg0bnVfNkk5M0pS?oc=5",
+            "summary": "Actualización automática filtrada para definición y funciones del mercado de divisas. USD/MXN: ¿Seguirá bajando el tipo de cambio? Proyección UBS, dólar a peso mexicano Yahoo Finanzas"
+          },
+          {
+            "headline": "Contexto reciente para Definición y funciones del mercado de divisas: Peso mexicano avanza a 17 por dólar: ¿qué riesgos amenazan su rally?",
+            "source": "expansion.mx",
+            "date": "14 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY3Vlbzg4UzZZUkY4UGN4WjVlVGp2TlVDZWZsSmJRTjBtMWRzRzA5c2NpWUdGN3lFZmNCT2lZZUNrV1J2TzEzSlpQdDNmRDktSGtnZFNJeHZvWk5MOFpSczZsU0pKV0NOWC0wbzJtTl9KdkRrZUlGQjVaR2JlelRaYmtfUTl0bHZMN1lWU2M5T1FuUEVhMjBOc1VBR2s2cGw3Y3lXX3lnbDnSAagBQVVfeXFMTmN1ZW84OFM2WVJGOFBjeFo1ZVRqdk5VQ2VmbEpiUU4wbTFkc0cwOXNjaVlHRjd5RWZjQk9pWWVDa1dSdk8xM0paUHQzZkQ5LUhrZ2RTSXh2b1pOTDhaUnM2bFNKSldDTlgtMG8ybU5fSnZEa2VJRkI1WkdiZXpUWmJrX1E5dGx2TDdZVlNjOU9RblBFYTIwTnNVQUdrNnBsN2N5V195Z2w5?oc=5",
+            "summary": "Actualización automática filtrada para definición y funciones del mercado de divisas. Peso mexicano avanza a 17 por dólar: ¿qué riesgos amenazan su rally? expansion.mx"
+          },
+          {
+            "headline": "Lectura financiera para Definición y funciones del mercado de divisas: Sube el precio del Dólar hoy: Peso mexicano cae; cautela en torno a Medio Oriente",
+            "source": "Yahoo Finanzas",
+            "date": "10 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc3ExZlpUN3kxbUl3WlBkR016eE9lUG9UWGpUdGNyZ1VOWm1hVnRUQ2RibjRwWnpxeHNGVWRmcTNsYk9ld0pLbUVfRkgxd1Z4ZDNlSldqd2RpYVVaNE00QWRBS3N5Qm5UUm1WMzdQMEFhaktIMkJncEdmWkhRVzVwYUc1Y3BtemlNeGFoMS1FcWF2LWhqTGNpWA?oc=5",
+            "summary": "Actualización automática filtrada para definición y funciones del mercado de divisas. Sube el precio del Dólar hoy: Peso mexicano cae; cautela en torno a Medio Oriente Yahoo Finanzas"
+          }
+        ],
+        "effective-rate": [
+          {
+            "headline": "Dato clave para Tipo de cambio efectivo: Peso mexicano cierra estable frente al dólar y termina la semana con moderado avance acumulado",
             "source": "El Economista",
-            "date": "29 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2xPSTAzVXBsdXRjUHhweHFjWTYwdmRkSk9sNENPQjRxVFBXU1BQeC1EdFZrNG1TeXd2eU5pUEE2Zm9ieFRsdWI1aXZMRnN2MXpwY3ZPMG9RcDNwVHNvamRvMnZSU2R2MV9hdjd2TWtNLUZjLXpTQk1kcVV4OUxmMzk2Tl94R2plSGt4ckVZbU82ZlBoM0IxYV80em1nNW9ZczMyOG9aalRlQdIBrwFBVV95cUxOR0Z2bzFrWGR4Zl9TdWo4UUg4QmR5WFg3Wkw5UHlQb203VDZneDdzWXVETG5iQklaTDB3WUd2dXpHdjZ0U2VubFVzOHBLRUQzOUFOUmEzN2FRRUg3ZHpaUEt2YVZFR0xJNVVTQmlqMVRpaS1pZHlqTUU5Mm1RMUVtUWRwVHYyWFJIdmZZY2N4dUhyMzZ5VGRJUHNHc3Jkb0NoLWR3NndPNWFPZG5hYnpV?oc=5",
-            "summary": "Actualización automática filtrada para definición y funciones del mercado de divisas. Peso mexicano se deprecia frente al dólar; mercado se alista para el anuncio de la Fed El Economista"
+            "date": "3 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV1loVS0wS0NUTlFjZDF6VEpwNE5SemZiOUxCSW80NEt5XzhYck5CamRGd1FQWkhsbE1MSFlsbk5uSzZGRkZ4aHdNcjNfZi1nVTE1aXlId2taSWlGODU5d2Y1dmMteW5PYmRFQTI5dmRRNjF5Mm5aTWVZRnJLZG5SUHp6OVNsNXNCNjB1cmd5WTgtUEdidy1tenFpdVJPVi10dUJmMnFQONIBrAFBVV95cUxPQ016T2s4OEZvSkdRNFdfTEUzeWtKNjQtWUZ2aVVGZ0xsZG5wUG9qN0ZLNGtUTmtEU29hak51dEYxcDFRSUR5UWpfQ2dsWVZYOFBNaGVaREk0dm1tc0l2cW14UUNWRE9kMnpyWV9iT1QySmVlS3prSWNabjN2ekhlS05fN3dJdmExcGhZR19CT21OUGJYazdCSjNQTHVSZWJUV2FkdFRwMVVjNTBy?oc=5",
+            "summary": "Actualización automática filtrada para tipo de cambio efectivo. Peso mexicano cierra estable frente al dólar y termina la semana con moderado avance acumulado El Economista"
           },
           {
-            "headline": "Contexto reciente para Definición y funciones del mercado de divisas: Precio del Dólar hoy: Peso mexicano afloja el paso, USD/MXN a la espera de la Fed",
-            "source": "Yahoo Finanzas",
-            "date": "28 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPXzQybzZ1YnprRDRHb1hINHNPRlBzcFRFYVNlSmxqME1mdF9URUhJTzR6S2VGNUJzbUx3dEpPVnphQnpKTndPMU8tT2Z6THdfdDVEWlJtWF9FVV9yTVFHME1lZEVpN1haeE5ZcVoxR3NBOXJUV01icllyR1ZxQUVpYnQzc1RvZ2hORmtvcUNFYnZOR2k2OUI3Zkp3NA?oc=5",
-            "summary": "Actualización automática filtrada para definición y funciones del mercado de divisas. Precio del Dólar hoy: Peso mexicano afloja el paso, USD/MXN a la espera de la Fed Yahoo Finanzas"
+            "headline": "Contexto reciente para Tipo de cambio efectivo: Peso mexicano avanza frente al dólar tras noticias sobre mediación en Oriente Medio",
+            "source": "El Economista",
+            "date": "20 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNUN3gxX1hoekpPNERvV1JVTWxjX1J6VkVHRGFNRTduUWlXRktnM3kzaDRveWVucTZvbjRNd2YxTE1DNjM1V0oyV25iTDFHZUxJbExZLV90dlVrSUpQTXBoM1Vib2FQLTM1RGRhdlF4Q0EzRUxibEROQk42aGE2VnJ1V2cxNGctZmo5QjdJc1N6RzNZT0pLaWJyQUNVa01vMTViWlBqZDXSAa4BQVVfeXFMT3FOTEY5MF8yaHA0eHkySi01T19wLWxuSGlfNDYxWDF3UzVrTUZHcWNLaU9sXzRteENpTDVJOF95OG01ZngzX1VLWm5GQnR2QWkyam82Nld1MDFEWWEyRS15Xy1zVUtCZXF1QnVYanFaR08ydW1abk4tUm56RFlVbi15TW0wUHVDODVVSEVnUUlOOTlrRHlqb3ZjZW9kUTVGUzdVRWpOT3hPT3JfNzBB?oc=5",
+            "summary": "Actualización automática filtrada para tipo de cambio efectivo. Peso mexicano avanza frente al dólar tras noticias sobre mediación en Oriente Medio El Economista"
           },
           {
-            "headline": "Lectura financiera para Definición y funciones del mercado de divisas: Precio del Dólar hoy: peso mexicano borra pérdidas, dólar cae tras decisión de Fed",
-            "source": "Yahoo Finanzas",
-            "date": "29 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONjltR3J4VDRDenhjOVpseGgyME1KcGFxTllKNGtaMmhXTU9pN0JvMmVUaWh5blVvSHY4cVNBdlp3ZzJSYkVBcGo4QW1rcHdwRnp2elZtZGFyeFE4YVRYNkE3QlNmdEV1NmFvOFZPZnc3azZSN1RmXzRCcE5MMHFhTmRqdE9ONm1XbWdhNlA5TGhLbVVGczBRamNn?oc=5",
-            "summary": "Actualización automática filtrada para definición y funciones del mercado de divisas. Precio del Dólar hoy: peso mexicano borra pérdidas, dólar cae tras decisión de Fed Yahoo Finanzas"
+            "headline": "Lectura financiera para Tipo de cambio efectivo: EU recauda 23,000 millones de dólares con aranceles a México",
+            "source": "El Economista",
+            "date": "14 jun 2026",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUlZMW5UTllWbm9nMmxSSFBFRjJzbDQ2bmtpLUZfMHNaZ0wzQTFhMUk1elhfRDBXb0ZFc01VbVBxN0VkQmhmZ3U5VlRBYXlPRHJ1Qm9GbmM0d3VudDh0cXg1S1dmUl95ODFDZ25tcVg2LU11b25vdzNhT3RKcVBHZ1p4N014akJ4d01ON1RKYlVPT3lrR2kyVlo4SHl1bUxXR1VMemtRdXc1R0NEU1lMQ1ZNY9IBuAFBVV95cUxPcUwyT1h0QUVJakNReFNjMDQtNTlsdkN1V3BJbEpTSThETlRQYW9ZbkpMQkNnX3phbHp6X3YzNEoyOFBLMkNIV2cwWUFpeWVUeHQzTzd2bldjYVhvOE8wSmF4TXctbUQyWUFJRUpxb3BNVDZHUy1OUlU2aGUyNGM5UG5ZaDBnOXZOSWRWc2dqQndsSE9LTklTZm9RZmY3UnVCY3BnQklpbUVJUTAta2syQ2s1NnhHZGJ6?oc=5",
+            "summary": "Actualización automática filtrada para tipo de cambio efectivo. EU recauda 23,000 millones de dólares con aranceles a México El Economista"
           }
         ],
         "international-cases": [
           {
-            "headline": "Dato clave para Casos internacionales: Fitch ve a México con grado de inversión, pero alerta por Pemex y bajo crecimiento de la economía",
-            "source": "expansion.mx",
-            "date": "29 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPamo1cUM0eWJBaWotT1BaM0RSUVhWTUhaZDE3bE9oTTJkemFUc2FOOUJYN3VrVEdONUZ2UjBQOWZSak56bHQtcjEwOTJYX2c4aTZwQlNGaHNuR2FzWkFJOWJJSkcyVGdEZE8xQS1XeVQ4clB1QnZpQzEtYVk0X2F5REotSdIBkAFBVV95cUxNS2cyZVM0ZkY2cHhoVUJSb2FPMzFreFZ1NGtBSGFWX05XWS1FaHJYbG1zY1ZIQ0VVSHFUNVRmY1ZUZVFzblIwd093cGNGYWlyQ0htRlVkZXNXeFdmV01HUjFhQWJTRmNUYU1NbW1TU3hnWmdkMGdZMTN0ajR0SXpXQWJKUjh1NThIZlp6QmxzWi0?oc=5",
-            "summary": "Actualización automática filtrada para casos internacionales. Fitch ve a México con grado de inversión, pero alerta por Pemex y bajo crecimiento de la economía expansion.mx"
+            "headline": "Dato clave para Casos internacionales: Nuevo equilibrio económico de México con revisión del T-MEC",
+            "source": "El Economista",
+            "date": "1 jun 2026",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUstNmVIZEpwZ0MzTVlvakhrNW1KbUdkTHY0VmVIODZ4djU5ZFY0VUttZm8yWDgwTkZWUmFHTlB2Y2ZWM3JuNFJWRk13eU9CcHRuSzdoMUF4cW9OLWM4eVF6bFRHX05INkVYSGhRUVY2NWxISHJVRlo4cE5XQXM2NFl3Vk80Q01tdXNrd1JoUmJYYVVXMlRRRTM3VUJ5bnhDU3RLMVBJM19IQjQwT1HSAbMBQVVfeXFMTmVqQlpLWWdwU1l2ZEtMdFpCc0p1eDJ3T0dzY2RzZ3pyZ2hGY0xRNkdZVThNWlo0QkJWejQxU0d2YTVHX2swSmpSekJCOXZkdXZBQWVYLTBnLTVETkR5R3dncFNRWDhPRmRBNmNfM1FsMFIydVdTMmktRU5YMlJvX0NRdEJxd0tsRFdNQUdnWWNrVzc0S1JzdS05S2M2LXI4b0trQncyblJrS2VFalpWVHFnWTg?oc=5",
+            "summary": "Actualización automática filtrada para casos internacionales. Nuevo equilibrio económico de México con revisión del T-MEC El Economista"
           },
           {
-            "headline": "Contexto reciente para Casos internacionales: Ciberseguridad: un pendiente del T-MEC que México sí puede atender",
+            "headline": "Contexto reciente para Casos internacionales: Aumenta el riesgo de que México vuelva al estancamiento prepandemia aún con T-MEC: IIF",
             "source": "El Economista",
-            "date": "31 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUI3bmtyTExINWFKRHFNWE1JQ1hKdFF6Vll2SVZ2MVYtS0ZMTHZoS0dZZ2ZNa0lNYU9pX2FTRlU5Wm9IRF9MTTNQcGx1YlU4UmgweFoxa05VYmV6VGZORFNjcGJSOXQwYV9JbVFhZjdUVFRsN0lzejlhUWxkMnN5WlJMZXNEZUV5c1hYU3JKalE2Q0s3SV9MYmd2UjJycFExM0pvODZ4U0FrQdIBrwFBVV95cUxPdkF1WUhBNW9USTg4enNkYkxBZU9ad1ZzV0NkcjBhQ2NSS0Nua0VKMGVVNFp3V0VIQ2FKZW5fVWVTZHhOaVBUejhsdnJzaXh3RS1qR0hHV0hmQ0ZYODc0N0JoZENVeUxvX29MYlo5cEpLX0NVSFR3Q1lfUFU2LUw0NFdJTm9TWmZCYk5jTFBIREt2MWtNMzFKSEFCQ1FxUGtuU3FBb2ZlNzV3cWpFT2xV?oc=5",
-            "summary": "Actualización automática filtrada para casos internacionales. Ciberseguridad: un pendiente del T-MEC que México sí puede atender El Economista"
+            "date": "22 jul 2026",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYnh6ZFZSZjBtZ2ZVek01bFoxVkhfaUR3ZEJTZjJWQW5xR2VlUl9tV0dvNGFPbHdGc3ZXa0Z3ZWZIRFdWeUw2ZFRGSEFQbGhIaHRfT3hXN0todUNraXVKYzQ5TkFyUTV3VVNBSnJjRWNnOU9tazE2b3ZvclpBTmY0a25qSlBVc3l4ZHFReEVGcmthSUZmRFJVdXBPWmx2Wk9fRThHOVc5b2owd05fam9hRHhFdlBiUVQ1UHFWaS1yMXN3dDIwWXJfN0Nn0gHPAUFVX3lxTFBfalJLcS0yb0NLaE5IekYwdHFCTEtmV3BySTg2bGY5YUJwMG80alJCUVRRVXJ4cGtDU2VhNk5zUFIxSktES0FKYnVZc3JRZzNCSV9wMl8yTVhtM1p4Qm9UWHRPMHI4VG8yU2RTSDVTSHFnWVFJazlfRy13b3EybTJvckl6dzZVYU9NSWRJVkpjT2pCZU1USFk1WTV1ZDFvYzk0aHZwQVJhZ2JMOUFQaEl4WWluNjAwVElSeEJ1Z1Q3SzAwM3BIWm5SUWZvaWhKVQ?oc=5",
+            "summary": "Actualización automática filtrada para casos internacionales. Aumenta el riesgo de que México vuelva al estancamiento prepandemia aún con T-MEC: IIF El Economista"
           },
           {
-            "headline": "Lectura financiera para Casos internacionales: 26 de julio, Día Internacional de los Abuelos; ¿cuándo se celebra en México?",
+            "headline": "Lectura financiera para Casos internacionales: Incertidumbre del T-MEC mantendrá crecimiento de México entre 1 y 2%",
             "source": "El Economista",
-            "date": "26 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLVdMaFY1RUs2b29wRFdrWmY4b3E5M3BEUFhPY2ZlNENtWjhhcHRTejNIVzRlUGt2TWFEWmN0amFKZkI4aDREbE1aVmVReVV3Z0N2NU5lNkhaaFNRNGd2eVhfYllMR29uaEdGQWxWT2RhUDBUdDR5TmRuWnRrNlZWb0RScWl5SVlGbDNoenEzUUpoVHlzX2FzWkZ2M0h1YURENVNiZmE3ME92cDZuYjA2NFRiOULSAboBQVVfeXFMTVR5d2NxY2NTVFAtOVdvWFNwZDdvU0t2amdjOWpyenVzNTVSbGZJUTQxZExGOWhwbDlUbGozUHV2OEk2a2pHeDZKRjZWZWRxcGRTT0c1a05xVlMyM3lMaUlVS1lhOUE4NkFUNk1PY3RocnV6UFlNSTQxNXl4cE8zdWZiVzVSd1otNmIyazFral82RWUyS1lySzJPWmI4NTloZkxNbGwtaDdSZHBfWGZkRnVOQWFXcUlER1Z3?oc=5",
-            "summary": "Actualización automática filtrada para casos internacionales. 26 de julio, Día Internacional de los Abuelos; ¿cuándo se celebra en México? El Economista"
+            "date": "2 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHFSd2I5bERXdHRibHlNc1p6Y3ZzeUdGcDR1V09HOFJkVG9MRzJDc2xyd3FWOE1uSkNOdk91WHpsSDBKTHJ1YUpOXzY4WkZOa3l0dkFncm5KbFQ4eW5CSHgyRlZ6WDZKbE8zWXI2MTlzZ004WVZLY2FqMVRWaUFYRlRDUGI1bEk0NXBIRjZINDZER0dGVmxRTzZfTHNaTG9sRDd6RTlaYmN0Y1VLcW5SM1hn0gG3AUFVX3lxTE1fZF9qVW1oUVhEQkxIc2tvbUE3eVBaaktyXzY2UXdQVE1kZWhhSlZxU1hwRDhzSlB5WlRtaW05OXh6NmVNdVNLQlotbGdLOVQ1aW1NaGhzc05MZnFNNkVpQWx2eFVIZkY0dG16STJsclhkdGtnSzNoVjhkWWRycWlPdFpJd21yRVFXWHkxZVhRRV9Md19IckJ2dGdRblVYaW82ZEJId0d3dWQ1Nk96a3ljcjYwZ1FNOA?oc=5",
+            "summary": "Actualización automática filtrada para casos internacionales. Incertidumbre del T-MEC mantendrá crecimiento de México entre 1 y 2% El Economista"
           }
         ],
         "china-rise": [
@@ -156,18 +179,18 @@ export const AUTO_NEWS = {
             "summary": "Actualización automática filtrada para surgimiento económico de china. China responde a las acusaciones de exceso de capacidad y superávit comercial El Economista"
           },
           {
-            "headline": "Contexto reciente para Surgimiento económico de China: ¿Es la IA el principal motor del crecimiento de China?",
+            "headline": "Contexto reciente para Surgimiento económico de China: Balanza comercial de China supera expectativas en julio por exportaciones",
             "source": "Yahoo Finanzas",
-            "date": "18 jul 2026",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNlF6Nnd1V1VPVUh3dnBlaEdmd1FhMWFFTVpWcVJSQmxoSjcyLXAxNENnN2pIN3lxSGppYmVzVXI4ZDdTQnJPWDZNc3FOSTk5Mng2aGV3aF9yM2dOLXAyM3RPR3dxcHRmcHU4UWFDT2ZvamVLaEVJRXNKdzlMQi1sWEMwd3g5c3R2aXZseGRNNTc1STZEdFl4Tg?oc=5",
-            "summary": "Actualización automática filtrada para surgimiento económico de china. ¿Es la IA el principal motor del crecimiento de China? Yahoo Finanzas"
+            "date": "7 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTm9SX1RreEh5dW0zTTRsclRLV3QyVEkyN0M2WEdNM0xMSE5Pd25CV0IxUXhXbF9PX1Z6eHZLVWVoS2VUVzI0dDJOYzNNM0xPaHN1b3hsS19DdE5ucXVfbVRSWi1fSkdnY1R6UnJEcTA1R3BPcU50M1dBSG9VQzR2YlBXUUV3amtJbDZOUFhxc1p2UzlXdHJ6TEt1cE5uXzEzNHc?oc=5",
+            "summary": "Actualización automática filtrada para surgimiento económico de china. Balanza comercial de China supera expectativas en julio por exportaciones Yahoo Finanzas"
           },
           {
-            "headline": "Lectura financiera para Surgimiento económico de China: Las exportaciones de China se dispararon en abril a un ritmo mayor del esperado",
+            "headline": "Lectura financiera para Surgimiento económico de China: Las exportaciones e importaciones de China se disparan en julio",
             "source": "El Economista",
-            "date": "9 may 2026",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQXVXZWNjc0tMODlzWmVBSWhMVGhxWTctUWJsVFBzYXNfTi1ZQTBqS3lmTFV1ZXUwcEZGZ0tITXU1aElTczF4eFJwc3ZVTWV4dk5KUlZhRUxGM2pzM1NXZmNrMm1nbjdBVGlTaEZDZHZSVVdXUjR2Y2V5aUVRazlRQnljZkFnQzY3SVVfbmRHT2RrTUJpc1BkMDBMMm9Ga1A5WkRHRGhETHpSVkxGMDhNQThZanQtRUc2M2tF0gHAAUFVX3lxTE9fM0FZNFlmWi1oUkpvREswclI1dDQyZXF6bzlsQzNQbzRabTdxeVdVd0gxYm1FWXN0Q3JtZWhXWl9GSDBidkxRLVJCNllZY1Zkc1VkZFhfTmttemNheXN6UHcwQ2hKSUY5cmlPQzR3dWF1eERiTnhNWEFlWm1Ud3pqM0xsWjdwWHI0Sy1jVVc3ZDJZUjIwMVR0d09COUwwaV9NWC0wdFhVWlB5X0Y5NGtaeVZJTEliTUl6ajJxdVp6cA?oc=5",
-            "summary": "Actualización automática filtrada para surgimiento económico de china. Las exportaciones de China se dispararon en abril a un ritmo mayor del esperado El Economista"
+            "date": "7 ago 2026",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1QySDVmdzlONDNPdkp1ZGlWUjdQb0ZQMUZ0YTd6MEFyRjNvdVVkVGtkcVJtZ0szTFBPMnM0SERJeTR3MXdqeHNDaTNLMEpZeXdHNHI0SXFmNlBiMlVpMkw5OVhvemhUNUpMTllva0xxRTVfQnFVRmY4RlRGYXNETnZKUnJaWDhFSjFoV3ktYXVhOURVNXl0aVAzZ3FYbE5pZnllUW9BNVloYzRydVBydzlR0gG3AUFVX3lxTE9RNXN3RDNNRkc0d0JuQXAtTmN1Mkc0QWdXM0JEQ2trWjF3UV8tUTk3UnUwUnlFU3BEcVRadVBJTm9TanA3aG5DMF80cXJBbjFnVHhEc2ZaMjdYV244cWdLTDZLQnZidjhMSVRCODZLNnBjdHhYcFZvV0J0VU5pVVVOVDRkamR0aFEtdmRvTHpQUTByQUlYZzU3VTB5QWVnM2lvbW9EVWt6T09oY293X2U3aER2MXd0MA?oc=5",
+            "summary": "Actualización automática filtrada para surgimiento económico de china. Las exportaciones e importaciones de China se disparan en julio El Economista"
           }
         ]
       }
